@@ -16,6 +16,7 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 #### [BigQuery](https://cloud.google.com/bigquery/docs/reference/standard-sql/operators):
 
 - Bitwise: `&`, `|`, `^`, `~`, `<<`, `>>`
+- [Comparison][bigquery-comp]: `IS [NOT] DISTINCT FROM`
 - String/Array concatenation: `||`
 
 #### [DB2](https://www.ibm.com/docs/en/i/7.2?topic=le-expressions):
@@ -74,6 +75,7 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - [Assignment][psql-assign]: `:=`
 - [Bitwise][psql-math]: `&`, `|`, `#`, `~`, `>>`, `<<`
 - [Byte comparison][psql-byte]: `~>=~`, `~<=~`, `~>~`, `~<~`
+- [Comparison][psql-comp]: `IS [NOT] DISTINCT FROM`
 - [Geometric][psql-geo]: `@-@`, `@@`, `#`, `##`, `<->`, `@>`, `<@`, `&&`, `<<`, `>>`, `&<`, `&>`, `<<|`, `|>>`, `&<|`, `|&>`, `<^`, `>^`, `?#`, `?-`, `?|`, `?-|`, `?||`, `~=`
 - [JSON][psql-json]: `->`, `->>`, `#>`, `#>>`, `@>`, `?`, `?|`, `?&`, `||`, `#-`, `@?`, `@@`
 - [Named function params][psql-func]: `=>`
@@ -134,6 +136,7 @@ Same as Hive. Additionally (perhaps also in Hive?):
 #### [Trino][]:
 
 - Arithmetic: `%`
+- [Comparison][trino-comp]: `IS [NOT] DISTINCT FROM`
 - [Lambda expression][trino-lambda]: `->`
 - [Named arguments][trino-arg]: `=>`
 - [Object key-value separator][trino-obj]: `:`
@@ -154,6 +157,7 @@ Notes:
 [ada]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_21_3_embedded_sql_ada_program
 [pascal]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_21_8_embedded_sql_pascal_program
 [string concatenation]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_6_28_string_value_expression
+[bigquery-comp]: https://cloud.google.com/bigquery/docs/reference/standard-sql/operators#is_distinct
 [db2-math]: https://www.ibm.com/docs/en/i/7.2?topic=clause-expressions-in-where
 [db2-comp]: https://www.ibm.com/docs/en/i/7.2?topic=clause-comparison-operators
 [mariadb]: https://mariadb.com/kb/en/operators/
@@ -165,6 +169,7 @@ Notes:
 [plsql-for]: https://docs.oracle.com/en/database/oracle/oracle-database/19/lnpls/FOR-LOOP-statement.html
 [plsql-label]: https://docs.oracle.com/cd/B19306_01/appdev.102/b14261/goto_statement.htm
 [postgresql]: https://www.postgresql.org/docs/14/functions.html
+[psql-comp]: https://www.postgresql.org/docs/14/functions-comparison.html
 [psql-math]: https://www.postgresql.org/docs/14/functions-math.html
 [psql-like]: https://www.postgresql.org/docs/14/functions-matching.html#FUNCTIONS-LIKE
 [psql-regex]: https://www.postgresql.org/docs/14/functions-matching.html#FUNCTIONS-POSIX-REGEXP
@@ -198,6 +203,7 @@ Notes:
 [tsql-comp]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/comparison-operators-transact-sql?view=sql-server-ver16
 [trino]: https://trino.io/docs/current/functions/list.html#id1
 [trino-arg]: https://trino.io/docs/current/functions/table.html#argument-passing-conventions
+[trino-comp]: https://trino.io/docs/current/functions/comparison.html#is-distinct-operator
 [trino-lambda]: https://trino.io/docs/current/functions/lambda.html#lambda-expressions
 [trino-obj]: https://trino.io/docs/current/functions/json.html?highlight=json#json-object
 [trino-row]: https://trino.io/docs/current/sql/match-recognize.html#row-pattern-syntax
