@@ -10,6 +10,7 @@ Links to recources describing how to format SQL.
 - [How to Properly Format SQL Code](https://dzone.com/articles/24-rules-to-the-sql-formatting-standard)
 - [SQL style guide by Simon Holywell](https://www.sqlstyle.guide/)
 - [Transact-SQL Formatting Standards](https://www.red-gate.com/simple-talk/databases/sql-server/t-sql-programming-sql-server/transact-sql-formatting-standards-coding-styles/)
+- [Gitlab SQL style guide](https://about.gitlab.com/handbook/business-technology/data-team/platform/sql-style-guide/)
 
 ## Tools
 
