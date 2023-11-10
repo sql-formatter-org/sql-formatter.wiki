@@ -8,6 +8,7 @@ These come in the form of single question mark (`?`), supported by:
 
 - [BigQuery][]
 - [DB2][]
+- [DB2i][]
 - [MariaDB][]
 - [MySQL][]
 - [N1QL][]
@@ -41,7 +42,8 @@ These come in the form of single question mark (`?`), supported by:
 
 [identifier]: ./identifiers
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#query_parameters
-[db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-prepare#r0000975__l975
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=statements-prepare#r0000975__title__7
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=statements-prepare#rbafzpreph2__title__8
 [mariadb]: https://mariadb.com/kb/en/prepare-statement/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/prepare.html
 [n1ql]: https://docs.couchbase.com/server/current/n1ql/n1ql-language-reference/prepare.html#parameters
