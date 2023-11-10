@@ -10,6 +10,8 @@ Array literals `[1, "two", 3]`. Supported by:
 Array literals `ARRAY[1, 2, 3]`. Supported by:
 
 - [BigQuery][bigquery-literals].
+- [DB2][db2-literals].
+- [DB2i][db2i-literals].
 - [PostgreSQL][postgres-literals].
 - [Trino][]
 
@@ -23,6 +25,8 @@ Array and Map access using square brackets like `arr[1]` and `map['key']`.
 
 Supported by:
 
+- [DB2][]
+- [DB2i][]
 - [Hive][]
 - [Spark][]
 - [N1QL][]
@@ -48,3 +52,7 @@ Notes:
 [trino]: https://trino.io/docs/current/functions/array.html
 [bigquery-literals]: https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#array_literals
 [postgres-literals]: https://www.postgresql.org/docs/current/arrays.html
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=expressions-array-element-specification
+[db2-literals]: https://www.ibm.com/docs/en/db2/11.5?topic=expressions-array-constructor
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=expressions-array-element-specification
+[db2i-literals]: https://www.ibm.com/docs/en/i/7.5?topic=expressions-array-constructor
