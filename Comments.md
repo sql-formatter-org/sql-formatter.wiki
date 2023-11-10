@@ -52,7 +52,8 @@ Some dialects additionally support c-style slash-comments:
 ## Links to comment syntax in all dialects
 
 - [BigQuery](https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#comments)
-- [DB2](https://www.ibm.com/docs/en/db2/9.7?topic=statements-sql-comments)
+- [DB2](https://www.ibm.com/docs/en/db2/11.5?topic=statements-sql-comments)
+- [DB2i](https://www.ibm.com/docs/en/i/7.5?topic=statements-sql-comments)
 - [Hive](https://issues.apache.org/jira/browse/HIVE-15765)
 - [MariaDB](https://mariadb.com/kb/en/comment-syntax/)
 - [MySQL](https://dev.mysql.com/doc/refman/8.0/en/comments.html)
