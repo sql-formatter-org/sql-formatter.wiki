@@ -19,10 +19,19 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - [Comparison][bigquery-comp]: `IS [NOT] DISTINCT FROM`
 - String/Array concatenation: `||`
 
-#### [DB2](https://www.ibm.com/docs/en/i/7.2?topic=le-expressions):
+#### [DB2](https://www.ibm.com/docs/en/db2/11.5?topic=elements-expressions):
 
-- [Arithmetic][db2-math]: `**`
-- [Comparison][db2-comp]: `¬=`, `¬>`, `!>`, `¬<`, `!<`
+- [Arithmetic][db2-exp]: `**`,  `%`
+- Bitwise: `&`, `|`, `^`<sup>4</sup>, `~`
+- [Comparison][db2-comp]: `¬=`, `¬>`, `!>`, `¬<`, `!<`, `^=`, `^<`, `^>`
+- String concatenation: `CONCAT`, `||`
+- [Dereference operation][db2-deref]: `->`
+- [Named arguments][db2-arg]: `=>`
+
+#### [DB2i](https://www.ibm.com/docs/en/i/7.5?topic=le-expressions):
+
+- [Arithmetic][db2i-math]: `**`
+- [Comparison][db2i-comp]: `¬=`, `¬>`, `!>`, `¬<`, `!<`
 - String concatenation: `CONCAT`, `||`
 
 #### [Hive](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF):
@@ -148,6 +157,7 @@ Notes:
 1. Tested SingleStoreDB boolean operators manually. Found no docs for these.
 2. SingleStoreDB only clearly documents the use of `=` operator for assignment, but testing shows that `:=` works as well (the docs also contain a lonely example that uses the `:=` syntax).
 3. Tested on [Oracle Live SQL playground](https://livesql.oracle.com/apex/f?p=590:1:5443282639708::NO:RP::) the following operators: `**`, `~=`. Both of them produced an error.
+4. Treated as exponentiation when `SQL_COMPAT='NPS'`, normally treated as XOR.
 
 [sql-comp]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#comp-op
 [sql-bool]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#boolean-value-expression
@@ -158,8 +168,12 @@ Notes:
 [pascal]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_21_8_embedded_sql_pascal_program
 [string concatenation]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_6_28_string_value_expression
 [bigquery-comp]: https://cloud.google.com/bigquery/docs/reference/standard-sql/operators#is_distinct
-[db2-math]: https://www.ibm.com/docs/en/i/7.2?topic=clause-expressions-in-where
-[db2-comp]: https://www.ibm.com/docs/en/i/7.2?topic=clause-comparison-operators
+[db2-exp]: https://www.ibm.com/docs/en/db2/11.5?topic=nps-operators
+[db2-comp]: https://www.ibm.com/docs/en/db2/11.5?topic=predicates-basic-predicate#r0000746__altforms__title__1
+[db2-deref]: https://www.ibm.com/docs/en/db2/11.5?topic=expressions-dereference-operation
+[db2-arg]: https://www.ibm.com/docs/en/db2/11.5?topic=elements-functions#r0000735__func-invoke__title__1
+[db2i-math]: https://www.ibm.com/docs/en/i/7.5?topic=clause-expressions-in-where
+[db2i-comp]: https://www.ibm.com/docs/en/i/7.5?topic=clause-comparison-operators
 [mariadb]: https://mariadb.com/kb/en/operators/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/non-typed-operators.html
 [n1ql-obj]: https://docs.couchbase.com/server/current/n1ql/n1ql-language-reference/datatypes.html#objects
