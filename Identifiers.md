@@ -5,7 +5,7 @@ The differences from this are listed below:
 
 - [BigQuery][]: single dashes (`-`) can be used, but not at the beginning or end.
 - [DB2][]: first char can be an uppercase letter (a lowercase letter gets converted to uppercase). My testing in [dbfiddle][] shows that `@`, `#`, or `$` characters can be used anywhere inside an identifier.
-- [DB2i][]: like DB2. The [DB2i docs][db2lib] state that only the first char can be one of these, but [#550][issue550] suggests that these can also appear after first character.
+- [DB2i][]: like DB2. The [IBM i docs][db2lib] state that only the first char can be one of these, but [#550][issue550] suggests that these can also appear after first character.
 - [Hive][]: _(no differences)_
 - [MariaDB][]: no first-letter restrictions. The characters `[a-zA-Z0-9_$]` and unicode letters are allowed everywhere. Can begin with digit, but can't only contain digits.
 - [MySQL][]: same as MariaDB.
