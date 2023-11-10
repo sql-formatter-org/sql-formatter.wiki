@@ -4,7 +4,8 @@ Most dialects support `[a-zA-Z_]` as first character and `[a-zA-Z0-9_]` as rest 
 The differences from this are listed below:
 
 - [BigQuery][]: single dashes (`-`) can be used, but not at the beginning or end.
-- [DB2][]: first char can be an uppercase letter, [`@`, `#`, or `$`.][db2lib] (a lowercase letter gets converted to uppercase). See also [#550][issue550].
+- [DB2][]: first char can be an uppercase letter (a lowercase letter gets converted to uppercase). 
+- [DB2i][]: like DB2, but additionally `@`, `#`, or `$` characters can be used. The [DB2i docs][db2lib] state that only the first char can be one of these, but [#550][issue550] suggests that these can also appear after first character.
 - [Hive][]: _(no differences)_
 - [MariaDB][]: no first-letter restrictions. The characters `[a-zA-Z0-9_$]` and unicode letters are allowed everywhere. Can begin with digit, but can't only contain digits.
 - [MySQL][]: same as MariaDB.
@@ -27,6 +28,7 @@ There is a considerable variation in implementations:
 
 - `` `..` `` [BigQuery][]
 - `".."` [DB2][] (repeated `"` used for escaping)
+- `".."` [DB2i][] It seems that escaping is not supported. Also a single quote `'` can be configured for quoting.
 - `` `..` `` [Hive][] (repeated `` ` `` used for escaping)
 - `` `..` ``, (`".."`<sup>1</sup>, `[..]`<sup>2</sup>) [MariaDB][] (repeated `` ` `` used for escaping)
 - `` `..` ``, (`".."`<sup>1</sup>) [MySQL][] (repeated `` ` `` used for escaping)
@@ -50,8 +52,9 @@ Notes:
 5. Tested SingleStoreDB syntax manually. Haven't found any documentation for these low-level details.
 
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical
-[db2]: https://www.ibm.com/docs/en/db2/9.7?topic=elements-identifiers
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=elements-identifiers
 [db2lib]: https://jazz.net/sandbox01-clmhelp/index.jsp?topic=%2Fcom.ibm.team.scm.doc%2Ftopics%2Fr_RTCp_libraryparms.html
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=identifiers-sql
 [issue550]: https://github.com/sql-formatter-org/sql-formatter/issues/550
 [hive]: https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=27362034#LanguageManualDDL-AlterColumn
 [mariadb]: https://mariadb.com/kb/en/identifier-names/
