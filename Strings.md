@@ -14,6 +14,7 @@ The real world implementations have lots of variation:
   - `GX'..'` a graphic hex string (no escaping)
   - `UX'..'` a Unicode hex string / UCS-2 graphic string (no escaping)
   - `U&'..'` [a Unicode string][db2-unicode] (two single quotes `''` are used for escaping)
+- [DB2i][]: The same as DB2, but `U&'..'` seems to be not supported.
 - [Hive][]: `'..'`, `".."` (backslash `\` used for escaping)
 - [MariaDB][]:
   - `'..'`, `".."`<sup>2</sup> (backslash `\`<sup>1</sup> or repeated single-quote `''` used for escaping)
@@ -70,8 +71,9 @@ The real world implementations have lots of variation:
 6. Only single-quoted versions are supported.
 
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#string_and_bytes_literals
-[db2]: https://www.ibm.com/docs/en/db2/9.7?topic=elements-constants
-[db2-unicode]: https://www.ibm.com/docs/en/db2/9.7?topic=database-language-aware-collation
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=elements-constants#r0000731__title__6
+[db2-unicode]: https://www.ibm.com/docs/en/db2/11.5?topic=database-language-aware-collation
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=elements-constants
 [hive]: https://cwiki.apache.org/confluence/display/hive/languagemanual%20types#LanguageManualTypes-StringsstringStrings
 [mariadb]: https://mariadb.com/kb/en/string-literals/
 [mariadb-hex]: https://mariadb.com/kb/en/hexadecimal-literals/
