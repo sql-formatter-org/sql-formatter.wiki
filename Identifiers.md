@@ -4,7 +4,7 @@ Most dialects support `[a-zA-Z_]` as first character and `[a-zA-Z0-9_]` as rest 
 The differences from this are listed below:
 
 - [BigQuery][]: single dashes (`-`) can be used, but not at the beginning or end.
-- [DB2][]: first char can be an uppercase letter (a lowercase letter gets converted to uppercase). 
+- [DB2][]: first char can be an uppercase letter (a lowercase letter gets converted to uppercase). My testing in [dbfiddle][] shows that `@`, `#`, or `$` characters can be used anywhere inside an identifier.
 - [DB2i][]: like DB2, but additionally `@`, `#`, or `$` characters can be used. The [DB2i docs][db2lib] state that only the first char can be one of these, but [#550][issue550] suggests that these can also appear after first character.
 - [Hive][]: _(no differences)_
 - [MariaDB][]: no first-letter restrictions. The characters `[a-zA-Z0-9_$]` and unicode letters are allowed everywhere. Can begin with digit, but can't only contain digits.
@@ -71,3 +71,4 @@ Notes:
 [sqlite-syntax-pdf]: https://www.pearsonhighered.com/assets/samplechapter/0/6/7/2/067232685X.pdf
 [transact-sql]: https://docs.microsoft.com/en-us/sql/relational-databases/databases/database-identifiers?view=sql-server-ver15
 [trino]: https://github.com/trinodb/trino/blob/ca7dcaa873b9dd24185e9a69cecdd1dd8717694c/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L1175-L1189
+[dbfiddle]: https://dbfiddle.uk
