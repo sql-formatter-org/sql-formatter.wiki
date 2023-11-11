@@ -22,6 +22,16 @@ Other dialects have some variations:
         ORDER OF table_name
       | expr [ASC | DESC] [NULLS FIRST | NULLS LAST]
 
+[DB2i][]:
+
+    ORDER [SIBLINGS] BY INPUT SEQUENCE
+
+    ORDER [SIBLINGS] BY sort_specification [ {"," sort_specification}... ]
+
+    sort_specification:
+        ORDER OF table_name
+      | expr [ASC | DESC] [NULLS FIRST | NULLS LAST]
+
 [Hive][] and [Spark][] provide ORDER BY, SORT BY, CLUSTER BY, DISTRIBUTE BY:
 
     ORDER BY {column [ASC | DESC] [NULLS FIRST | NULLS LAST]} ["," ...]
@@ -62,7 +72,8 @@ Other dialects have some variations:
 
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#order-by-clause
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#order_by_clause
-[db2]: https://www.ibm.com/docs/en/db2/9.7?topic=queries-subselect#r0000875__orderby
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=subselect-order-by-clause
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=subselect-order-by-clause
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+SortBy
 [mariadb]: https://mariadb.com/kb/en/select/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
