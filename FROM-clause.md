@@ -26,7 +26,13 @@ Does not support `NATURAL JOIN`.
 
 [DB2][]:
 
-Does not support `NATURAL JOIN` and `USING` specification.
+Does not support `NATURAL JOIN`.
+
+[DB2i][]:
+
+Does not support `NATURAL JOIN`.
+
+Additionally supports `[LEFT|RIGHT] EXCEPTION JOIN`
 
 [Hive][]:
 
@@ -113,7 +119,8 @@ Supports the full standard.
 
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_7_5_from_clause
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#join_types
-[db2]: https://www.ibm.com/docs/en/db2-for-zos/12?topic=clause-joined-table
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=clause-joined-table
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=clause-joined-table
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Joins
 [mariadb]: https://mariadb.com/kb/en/join-syntax/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/join.html
