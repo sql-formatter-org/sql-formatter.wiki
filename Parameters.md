@@ -29,6 +29,7 @@ These come in the form of single question mark (`?`), supported by:
 
 - [BigQuery][]: `@` followed by [identifier][] (either quoted or unquoted)
 - [DB2][]: colon (`:`) followed by name (the name can include letters, numbers, and the symbols `@`, `#`, `$`, and `_`)
+- [DB2i][]: colon (`:`) followed by name.
 - [N1QL][]: `$` followed by unquoted [identifier][]
 - [PL/SQL][]: colon (`:`) followed by name (`[a-zA-Z][a-zA-Z0-9_]*`)
 - [SQLite][]: `$`, `@` or `:` followed by unquoted [identifier][]
@@ -43,7 +44,7 @@ These come in the form of single question mark (`?`), supported by:
 [identifier]: ./identifiers
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#query_parameters
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=statements-prepare#r0000975__title__7
-[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=statements-prepare#rbafzpreph2__title__8
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=variables-in-dynamic-sql
 [mariadb]: https://mariadb.com/kb/en/prepare-statement/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/prepare.html
 [n1ql]: https://docs.couchbase.com/server/current/n1ql/n1ql-language-reference/prepare.html#parameters
