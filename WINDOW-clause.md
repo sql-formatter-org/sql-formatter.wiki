@@ -42,6 +42,7 @@ Other than that, the following dialects support everything else:
 |---------------------------|--------------------|--------------------|
 | [BigQuery][]              | :heavy_check_mark: | :heavy_check_mark: |
 | [DB2][]                   |                    | :heavy_check_mark: |
+| [DB2i][]                  |                    | :heavy_check_mark: |
 | [Hive][]                  | :heavy_check_mark: | :heavy_check_mark: |
 | [MySQL][]                 | :heavy_check_mark: | :heavy_check_mark: |
 | [MariaDB][]               |                    | :heavy_check_mark: |
@@ -79,6 +80,7 @@ Other than that, the following dialects support everything else:
 [sql-win-func]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_6_10_window_function
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/window-function-calls#def_window_spec
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=expressions-olap-specification
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=expressions-olap-specifications
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Select
 [mariadb]: https://mariadb.com/kb/en/window-functions-overview/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
