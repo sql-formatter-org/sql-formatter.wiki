@@ -8,7 +8,7 @@ There's a considerable variation is dialects:
 
     GROUP BY { expr ["," ...] | ROLLUP { expr ["," ...] } }
 
-[DB2][]:
+[DB2][] & [DB2i]:
 
     GROUP BY { expr | GROUPING SETS grouping_sets | super_groups } ["," ...]
 
@@ -111,7 +111,8 @@ There's a considerable variation is dialects:
 
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#query-specification
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#group_by_clause
-[db2]: https://www.ibm.com/docs/en/db2/9.7?topic=queries-subselect#r0000875__grpby
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=subselect-group-by-clause
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=subselect-group-by-clause
 [hive]: https://cwiki.apache.org/confluence/display/Hive/Enhanced+Aggregation%2C+Cube%2C+Grouping+and+Rollup
 [mariadb]: https://mariadb.com/kb/en/select/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
