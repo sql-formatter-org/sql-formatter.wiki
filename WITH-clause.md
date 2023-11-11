@@ -34,6 +34,22 @@ No dialect fully supports the standard:
     common_table_expression:
       identifier ["(" column_name_list ")"] AS "(" query_expression ")"
 
+[DB2i][]:
+
+    WITH [RECURSIVE] common_table_expression ["," ...]
+
+    common_table_expression:
+      identifier ["(" column_name_list ")"] AS "(" query_expression ")" [search_clause] [cycle_clause]
+
+    search_clause:
+      SEARCH {DEPTH | BREATH} FIRST BY column_name_list SET identifier
+
+    cycle_clause:
+      CYCLE column_name_list
+        SET identifier TO expr
+        DEFAULT expr
+        [USING identifier]
+
 [Hive][]:
 
     WITH common_table_expression ["," ...]
@@ -153,7 +169,8 @@ No dialect fully supports the standard:
 
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#with-clause
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#with_clause
-[db2]: https://www.ibm.com/docs/en/db2-for-zos/12?topic=queries-select-statement
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=queries-select-statement
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=queries-select-statement
 [hive]: https://cwiki.apache.org/confluence/display/Hive/Common+Table+Expression
 [mariadb]: https://mariadb.com/kb/en/with/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/with.html
