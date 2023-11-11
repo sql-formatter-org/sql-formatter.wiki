@@ -8,7 +8,7 @@ All dialects support that, but also quite a bit extra stuff:
 
     SELECT [ALL | DISTINCT] [AS {STRUCT | VALUE}]
 
-[DB2][]:
+[DB2][] & [DB2i][]:
 
     SELECT [ALL | DISTINCT]
 
@@ -78,7 +78,8 @@ All dialects support that, but also quite a bit extra stuff:
 
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#query-specification
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax
-[db2]: https://www.ibm.com/docs/en/db2/9.7?topic=queries-subselect
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=subselect-select-clause
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=subselect-select-clause
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Select
 [mariadb]: https://mariadb.com/kb/en/select/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
