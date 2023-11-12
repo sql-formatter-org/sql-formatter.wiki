@@ -8,7 +8,13 @@ Every dialect however supports either `LIMIT OFFSET` or `OFFSET FETCH` syntax.
 
 [DB2][]:
 
-    FETCH FIRST count {ROW | ROWS} ONLY
+    [OFFSET count {ROW | ROWS}]
+    [FETCH NEXT count {ROW | ROWS} ONLY]
+
+[DB2i][]:
+
+    [OFFSET count {ROW | ROWS}]
+    [FETCH {FIRST | NEXT} count {ROW | ROWS} ONLY]
 
 [Hive][]:
 
@@ -96,7 +102,8 @@ Starting with [SQL Server 2012][], one can use the `OFFSET FETCH` syntax:
 
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#query-specification
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#limit_and_offset_clause
-[db2]: https://www.ibm.com/docs/en/db2/9.7?topic=queries-subselect#r0000875__fet1st
+[db2]: https://www.ibm.com/docs/en/db2/11.5?topic=subselect-fetch-clause
+[db2i]: https://www.ibm.com/docs/en/i/7.5?topic=subselect-fetch-clause
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Select#LanguageManualSelect-LIMITClause
 [mariadb]: https://mariadb.com/kb/en/select/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
