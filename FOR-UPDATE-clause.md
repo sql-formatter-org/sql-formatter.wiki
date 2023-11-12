@@ -41,7 +41,7 @@ Non-standard additional select clauses in various dialects.
     FOR {UPDATE | NO KEY UPDATE | SHARE | KEY SHARE}
       [OF table_name [, ...]] [NOWAIT | SKIP LOCKED] [...]
 
-TODO: Research whether this syntax is also supported by some other SQL dialects besides Oracle.
+TODO: Check all other dialects.
 
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=statement-update-clause
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=statement-update-clause
