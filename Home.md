@@ -25,7 +25,7 @@ Reference of SQL syntax variations.
 - [WINDOW](./WINDOW-clause)
 - [ORDER BY](./ORDER-BY-clause)
 - [LIMIT & OFFSET](./LIMIT-clause)
-- [FOR UPDATE](./FOR-UPDATE-clause)
+- [Non‐standard clauses](./Non‐standard-clauses)
 - [Set operations](./Set-operations)
 
 ## DML statements
