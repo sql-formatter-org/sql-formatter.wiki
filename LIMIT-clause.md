@@ -8,10 +8,16 @@ Every dialect however supports either `LIMIT OFFSET` or `OFFSET FETCH` syntax.
 
 [DB2][]:
 
+    LIMIT count [OFFSET offset]
+    LIMIT offset, count
+
     [OFFSET count {ROW | ROWS}]
     [FETCH NEXT count {ROW | ROWS} ONLY]
 
 [DB2i][]:
+
+    LIMIT count [OFFSET offset]
+    LIMIT offset, count
 
     [OFFSET count {ROW | ROWS}]
     [FETCH {FIRST | NEXT} count {ROW | ROWS} ONLY]
