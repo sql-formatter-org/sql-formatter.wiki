@@ -6,7 +6,7 @@ Every dialect however supports either `LIMIT OFFSET` or `OFFSET FETCH` syntax.
 
     LIMIT count [OFFSET offset]
 
-[DB2][]:
+[DB2][]:<sup>1</sup>
 
     LIMIT count [OFFSET offset]
     LIMIT offset, count
@@ -14,7 +14,7 @@ Every dialect however supports either `LIMIT OFFSET` or `OFFSET FETCH` syntax.
     [OFFSET count {ROW | ROWS}]
     [FETCH NEXT count {ROW | ROWS} ONLY]
 
-[DB2i][]:
+[DB2i][]:<sup>1</sup>
 
     LIMIT count [OFFSET offset]
     LIMIT offset, count
@@ -105,6 +105,10 @@ Starting with [SQL Server 2012][], one can use the `OFFSET FETCH` syntax:
 
     [OFFSET offset [ROW | ROWS]]
     FETCH {FIRST | NEXT} count {ROW | ROWS} {ONLY | WITH TIES}
+
+Notes:
+
+1. DB2 and DB2i syntax diagrams don't mention the LIMIT clause, but it is mentioned at the bottom of the page as an alternative supported syntax.
 
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#query-specification
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#limit_and_offset_clause
