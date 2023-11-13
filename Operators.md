@@ -33,6 +33,7 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - [Arithmetic][db2i-math]: `**`
 - [Comparison][db2i-comp]: `¬=`, `¬>`, `!>`, `¬<`, `!<`
 - String concatenation: `CONCAT`, `||`
+- [Named arguments][db2i-arg]: `=>`
 
 #### [Hive](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF):
 
@@ -174,6 +175,7 @@ Notes:
 [db2-arg]: https://www.ibm.com/docs/en/db2/11.5?topic=elements-functions#r0000735__func-invoke__title__1
 [db2i-math]: https://www.ibm.com/docs/en/i/7.5?topic=clause-expressions-in-where
 [db2i-comp]: https://www.ibm.com/docs/en/i/7.5?topic=clause-comparison-operators
+[db2i-arg]: https://www.ibm.com/docs/en/i/7.5?topic=pl-call-statement
 [mariadb]: https://mariadb.com/kb/en/operators/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/non-typed-operators.html
 [n1ql-obj]: https://docs.couchbase.com/server/current/n1ql/n1ql-language-reference/datatypes.html#objects
