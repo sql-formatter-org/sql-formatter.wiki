@@ -13,6 +13,7 @@ These come in the form of single question mark (`?`), supported by:
 - [MySQL][]
 - [N1QL][]
 - [SQLite][]
+- [TiDB]
 - [Transact-SQL][]<sup>1</sup>
 - [Trino][]
 
@@ -52,5 +53,6 @@ These come in the form of single question mark (`?`), supported by:
 [postgresql]: https://www.postgresql.org/docs/14/sql-prepare.html
 [redshift]: https://docs.aws.amazon.com/redshift/latest/dg/r_PREPARE.html
 [sqlite]: https://sqlite.org/c3ref/bind_blob.html
+[tidb]: https://docs.pingcap.com/tidb/stable/system-variables
 [transact-sql]: https://docs.microsoft.com/en-us/dotnet/framework/data/adonet/configuring-parameters-and-parameter-data-types
 [trino]: https://trino.io/docs/current/sql/prepare.html
