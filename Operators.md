@@ -135,6 +135,15 @@ Same as Hive. Additionally (perhaps also in Hive?):
 - JSON: `->`, `->>`
 - String concatenation: `||`
 
+#### TiDB:
+
+- [Arithmetic][tidb-num]: `%`, `MOD`, `DIV`
+- [Assignment][tidb-oper]: `:=`
+- [Bitwise][tidb-oper]: `&`, `|`, `^`, `~`, `>>`, `<<`
+- [Comparison][tidb-oper]: `<=>` (NULL-safe equal operator)
+- [JSON][tidb-oper]: `->`, `->>`
+- [Logical][tidb-oper]: `&&`, `||`, `XOR`, `!`
+
 #### Transact-SQL:
 
 - [Arithmetic][tsql-math]: `%`
@@ -212,6 +221,8 @@ Notes:
 [ssdb-var]: https://docs.singlestore.com/managed-service/en/reference/sql-reference/user-defined-variables/set.html
 [spark-lambda]: https://github.com/sql-formatter-org/sql-formatter/issues/176
 [sqlite]: https://www.sqlite.org/lang_expr.html#operators_and_parse_affecting_attributes
+[tidb-oper]: https://docs.pingcap.com/tidb/stable/operators
+[tidb-num]: https://docs.pingcap.com/tidb/stable/numeric-functions-and-operators
 [tsql-math]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/arithmetic-operators-transact-sql?view=sql-server-ver16
 [tsql-scope]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/scope-resolution-operator-transact-sql?view=sql-server-ver16
 [tsql-bit]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/bitwise-operators-transact-sql?view=sql-server-ver16
