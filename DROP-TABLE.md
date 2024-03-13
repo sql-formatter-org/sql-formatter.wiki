@@ -59,6 +59,11 @@ _No support for DROP TABLE._
 
     DROP TABLE [IF EXISTS] table_name
 
+[TiDB][]:
+
+    DROP [TEMPORARY] TABLE [IF EXISTS] table_name ["," ...]
+      [RESTRICT | CASCADE]
+
 [Transact-SQL][]:
 
     DROP TABLE [IF EXISTS] table_name ["," ...]
@@ -81,5 +86,6 @@ _No support for DROP TABLE._
 [snowflake]: https://docs.snowflake.com/en/sql-reference/sql/drop-table.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-ddl-drop-table.html
 [sqlite]: https://www.sqlite.org/lang_droptable.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-drop-table
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/statements/drop-table-transact-sql?view=sql-server-ver15
 [trino]: https://trino.io/docs/current/sql/drop-table.html
