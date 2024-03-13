@@ -18,6 +18,7 @@
   - `$number` references the column at this place (from left to right) in the table, see [here](https://docs.snowflake.com/en/sql-reference/sql/select.html#parameters)
 - [Spark][]: `${name}` Like with Hive, these are substitution variables.
 - SQLite: _N/A_
+- [TiDB][tidb-user]: Same as MariaDB and MySQL. [System variables][tidb-sysvar]
 - [Transact-SQL][]: `@name` (using identifier syntax for name)
 - Trino: _N/A_
 
@@ -41,4 +42,6 @@ Notes:
 [singlestoredb]: https://docs.singlestore.com/managed-service/en/reference/sql-reference/user-defined-variables/set.html
 [snowflake]: https://docs.snowflake.com/en/sql-reference/session-variables.html
 [spark]: https://stackoverflow.com/questions/65019868/how-to-use-variables-in-sql-queries
+[tidb-user]: https://docs.pingcap.com/tidb/stable/user-defined-variables
+[tidb-sysvar]: https://docs.pingcap.com/tidb/stable/system-variables
 [transact-sql]: https://docs.microsoft.com/en-us/sql/relational-databases/databases/database-identifiers?view=sql-server-ver15
