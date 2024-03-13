@@ -104,6 +104,12 @@ And `NATURAL ... JOIN` versions of these.
 
 Supports the full standard.
 
+[TiDB][]:
+
+Does not support `FULL` keyword in joins (like `FULL OUTER JOIN` or `NATURAL FULL JOIN`).
+
+Additionally supports `STRAIGHT_JOIN`.
+
 [Transact-SQL][]:
 
 Does not support `NATURAL JOIN` and `USING` specification.
@@ -132,5 +138,6 @@ Supports the full standard.
 [snowflake]: https://docs.snowflake.com/en/sql-reference/constructs/join.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select-join.html
 [sqlite]: https://www.sqlite.org/syntax/join-clause.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-select
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/queries/from-transact-sql?view=sql-server-ver16
 [trino]: https://github.com/trinodb/trino/blob/c7b26825218d5d11e9469984977dee6856f362ff/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L299
