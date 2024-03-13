@@ -112,6 +112,14 @@ _No support for UPDATE_
     action:
       ABORT | FAIL | IGNORE | REPLACE | ROLLBACK
 
+[TiDB][]:
+
+    UPDATE [LOW_PRIORITY] [IGNORE] table_name
+      SET set_clause_list
+      [WHERE condition]
+      [ORDER BY ...]
+      [LIMIT row_count]
+
 [Transact-SQL][]:
 
     [WITH with_clause]
@@ -141,5 +149,6 @@ _No support for UPDATE_
 [snowflake]: https://docs.snowflake.com/en/sql-reference/sql/update.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax.html#dml-statements
 [sqlite]: https://www.sqlite.org/lang_update.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-update
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/queries/update-transact-sql?view=sql-server-ver16
 [trino]: https://trino.io/docs/current/sql/update.html
