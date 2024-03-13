@@ -69,6 +69,10 @@ _No support for CREATE TABLE._
 
     CREATE [TEMPORARY | TEMP] TABLE [IF NOT EXISTS]
 
+[TiDB][]:
+
+    CREATE [TEMPORARY] TABLE [IF NOT EXISTS]
+
 [Transact-SQL][]:
 
     CREATE TABLE
@@ -91,5 +95,6 @@ _No support for CREATE TABLE._
 [snowflake]: https://docs.snowflake.com/en/sql-reference/sql/create-table.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-ddl-create-table.html
 [sqlite]: https://www.sqlite.org/lang_createtable.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-create-table/
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/statements/create-table-transact-sql?view=sql-server-ver15
 [trino]: https://trino.io/docs/current/sql/create-table.html
