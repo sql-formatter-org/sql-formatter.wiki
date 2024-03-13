@@ -54,6 +54,7 @@ Other than that, the following dialects support everything else:
 | [Snowflake][]             |                    | :heavy_check_mark: |
 | [Spark][]                 | :heavy_check_mark: | :heavy_check_mark: |
 | [SQLite][]<sup>1</sup>    | :heavy_check_mark: | :heavy_check_mark: |
+| [TiDB][]                  | :heavy_check_mark: | :heavy_check_mark: |
 | [Trino][]<sup>1, 2</sup>  | :heavy_check_mark: | :heavy_check_mark: |
 | [Transact-SQL][]          | :heavy_check_mark: | :heavy_check_mark: |
 
@@ -92,5 +93,6 @@ Other than that, the following dialects support everything else:
 [snowflake]: https://docs.snowflake.com/en/sql-reference/functions-analytic.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select.html
 [sqlite]: https://www.sqlite.org/lang_select.html
+[tidb]: https://docs.pingcap.com/tidb/stable/window-functions
 [transact-sql]: https://docs.microsoft.com/en-US/sql/t-sql/queries/select-window-transact-sql?view=sql-server-ver16&viewFallbackFrom=sql-server-ver15
 [trino]: https://github.com/trinodb/trino/blob/c7b26825218d5d11e9469984977dee6856f362ff/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L696
