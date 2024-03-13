@@ -153,6 +153,13 @@ No dialect fully supports the standard:
     common_table_expression:
       identifier ["(" column_name_list ")"] AS [[NOT] MATERIALIZED] "(" query_expression ")"
 
+[TiDB][]:
+
+    WITH [RECURSIVE] common_table_expression ["," ...]
+
+    common_table_expression:
+      identifier ["(" column_name_list ")"] AS "(" query_expression ")"
+
 [Transact-SQL][]:
 
     WITH common_table_expression ["," ...]
@@ -182,5 +189,6 @@ No dialect fully supports the standard:
 [snowflake]: https://docs.snowflake.com/en/sql-reference/constructs/with.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select-cte.html
 [sqlite]: https://www.sqlite.org/syntax/common-table-expression.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-with
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/queries/with-common-table-expression-transact-sql?view=sql-server-ver16
 [trino]: https://github.com/trinodb/trino/blob/c7b26825218d5d11e9469984977dee6856f362ff/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L178
