@@ -87,6 +87,12 @@ Every dialect however supports either `LIMIT OFFSET` or `OFFSET FETCH` syntax.
 
     LIMIT count OFFSET offset
 
+[TiDB][] supports two forms:
+
+    LIMIT [offset ","] count
+
+    LIMIT count OFFSET offset
+
 [Transact-SQL][]:
 
 In older versions the only way is to use `TOP` syntax:
@@ -125,6 +131,7 @@ Notes:
 [snowflake]: https://docs.snowflake.com/en/sql-reference/constructs/limit.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select.html
 [sqlite]: https://www.sqlite.org/lang_select.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-select
 [transact-sql]: https://stackoverflow.com/questions/603724/how-to-implement-limit-with-sql-server
 [sql server 2012]: https://docs.microsoft.com/en-us/previous-versions/sql/sql-server-2012/ms188385(v=sql.110)?redirectedfrom=MSDN
 [trino]: https://github.com/trinodb/trino/blob/c7b26825218d5d11e9469984977dee6856f362ff/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L212
