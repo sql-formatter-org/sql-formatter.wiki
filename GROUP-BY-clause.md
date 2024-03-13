@@ -78,6 +78,10 @@ There's a considerable variation is dialects:
 
     GROUP BY expr ["," ...]
 
+[TiDB][]:
+
+    GROUP BY expr ["," ...] [WITH ROLLUP]
+
 [Transact-SQL][]:
 
     GROUP BY {expr | {ROLLUP group_expr | CUBE group_expr | GROUPING SETS grouping_set | "()" } ["," ...]
@@ -124,5 +128,6 @@ There's a considerable variation is dialects:
 [snowflake]: https://docs.snowflake.com/en/sql-reference/constructs/group-by.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select.html
 [sqlite]: https://www.sqlite.org/lang_select.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-select
 [transact-sql]: https://docs.microsoft.com/en-US/sql/t-sql/queries/select-group-by-transact-sql?view=sql-server-ver15
 [trino]: https://github.com/trinodb/trino/blob/c7b26825218d5d11e9469984977dee6856f362ff/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L257
