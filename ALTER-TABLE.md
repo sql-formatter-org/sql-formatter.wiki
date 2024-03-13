@@ -830,6 +830,54 @@ _No support for ALTER TABLE._
       | ADD [COLUMN] column_definition
       | DROP [COLUMN] column_name
 
+[TiDB][]:
+
+	AlterTableStmt ::=
+	    'ALTER' IgnoreOptional 'TABLE' TableName (
+		AlterTableSpecListOpt AlterTablePartitionOpt |
+		'ANALYZE' 'PARTITION' PartitionNameList ( 'INDEX' IndexNameList )? AnalyzeOptionListOpt |
+		'COMPACT' ( 'PARTITION' PartitionNameList )? 'TIFLASH' 'REPLICA'
+	    )
+
+	TableName ::=
+	    Identifier ('.' Identifier)?
+
+	AlterTableSpec ::=
+	    TableOptionList
+	|   'SET' 'TIFLASH' 'REPLICA' LengthNum LocationLabelList
+	|   'CONVERT' 'TO' CharsetKw ( CharsetName | 'DEFAULT' ) OptCollate
+	|   'ADD' ( ColumnKeywordOpt IfNotExists ( ColumnDef ColumnPosition | '(' TableElementList ')' ) | Constraint | 'PARTITION' IfNotExists NoWriteToBinLogAliasOpt ( PartitionDefinitionListOpt | 'PARTITIONS' NUM ) )
+	|   ( ( 'CHECK' | 'TRUNCATE' ) 'PARTITION' | ( 'OPTIMIZE' | 'REPAIR' | 'REBUILD' ) 'PARTITION' NoWriteToBinLogAliasOpt ) AllOrPartitionNameList
+	|   'COALESCE' 'PARTITION' NoWriteToBinLogAliasOpt NUM
+	|   'DROP' ( ColumnKeywordOpt IfExists ColumnName RestrictOrCascadeOpt | 'PRIMARY' 'KEY' |  'PARTITION' IfExists PartitionNameList | ( KeyOrIndex IfExists | 'CHECK' ) Identifier | 'FOREIGN' 'KEY' IfExists Symbol )
+	|   'EXCHANGE' 'PARTITION' Identifier 'WITH' 'TABLE' TableName WithValidationOpt
+	|   ( 'IMPORT' | 'DISCARD' ) ( 'PARTITION' AllOrPartitionNameList )? 'TABLESPACE'
+	|   'REORGANIZE' 'PARTITION' NoWriteToBinLogAliasOpt ReorganizePartitionRuleOpt
+	|   'ORDER' 'BY' AlterOrderItem ( ',' AlterOrderItem )*
+	|   ( 'DISABLE' | 'ENABLE' ) 'KEYS'
+	|   ( 'MODIFY' ColumnKeywordOpt IfExists | 'CHANGE' ColumnKeywordOpt IfExists ColumnName ) ColumnDef ColumnPosition
+	|   'ALTER' ( ColumnKeywordOpt ColumnName ( 'SET' 'DEFAULT' ( SignedLiteral | '(' Expression ')' ) | 'DROP' 'DEFAULT' ) | 'CHECK' Identifier EnforcedOrNot | 'INDEX' Identifier IndexInvisible )
+	|   'RENAME' ( ( 'COLUMN' | KeyOrIndex ) Identifier 'TO' Identifier | ( 'TO' | '='? | 'AS' ) TableName )
+	|   LockClause
+	|   AlgorithmClause
+	|   'FORCE'
+	|   ( 'WITH' | 'WITHOUT' ) 'VALIDATION'
+	|   'SECONDARY_LOAD'
+	|   'SECONDARY_UNLOAD'
+	|   ( 'AUTO_INCREMENT' | 'AUTO_ID_CACHE' | 'AUTO_RANDOM_BASE' | 'SHARD_ROW_ID_BITS' ) EqOpt LengthNum
+	|   ( 'CACHE' | 'NOCACHE' )
+	|   (
+		'TTL' EqOpt TimeColumnName '+' 'INTERVAL' Expression TimeUnit (TTLEnable EqOpt ( 'ON' | 'OFF' ))?
+		| 'REMOVE' 'TTL'
+		| TTLEnable EqOpt ( 'ON' | 'OFF' )
+		| TTLJobInterval EqOpt stringLit
+	    )
+	|   PlacementPolicyOption
+
+	PlacementPolicyOption ::=
+	    "PLACEMENT" "POLICY" EqOpt PolicyName
+	|   "PLACEMENT" "POLICY" (EqOpt | "SET") "DEFAULT"
+
 [Transact-SQL][]:
 
     ALTER TABLE table_name alter_table_action
@@ -936,5 +984,6 @@ _No support for ALTER TABLE._
 [snowflake]: https://docs.snowflake.com/en/sql-reference/sql/alter-table.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-ddl-alter-table.html
 [sqlite]: https://www.sqlite.org/lang_altertable.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-alter-table
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/statements/alter-table-transact-sql?view=sql-server-ver15
 [trino]: https://github.com/trinodb/trino/blob/c7b26825218d5d11e9469984977dee6856f362ff/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L65
