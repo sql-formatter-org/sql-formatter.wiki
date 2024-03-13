@@ -93,6 +93,8 @@ Every dialect however supports either `LIMIT OFFSET` or `OFFSET FETCH` syntax.
 
     LIMIT count OFFSET offset
 
+    [FETCH { FIRST | NEXT } [count] { ROW | ROWS } ONLY]
+
 [Transact-SQL][]:
 
 In older versions the only way is to use `TOP` syntax:
