@@ -102,6 +102,14 @@ _No support for DELETE_
       [WHERE condition]
       [RETURNING returning_clause]
 
+[TiDB][]:
+
+    DELETE [LOW_PRIORITY] [QUICK] [IGNORE] FROM table_name [[AS] alias]
+      [PARTITION "(" partition_list ")"]
+      [WHERE condition]
+      [ORDER BY ...]
+      [LIMIT row_count]
+
 [Transact-SQL][]:
 
     [WITH with_clause]
@@ -128,5 +136,6 @@ _No support for DELETE_
 [snowflake]: https://docs.snowflake.com/en/sql-reference/sql/delete.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax.html#dml-statements
 [sqlite]: https://www.sqlite.org/lang_delete.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-delete
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/statements/delete-transact-sql?view=sql-server-ver16
 [trino]: https://trino.io/docs/current/sql/delete.html
