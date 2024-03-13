@@ -52,6 +52,10 @@ The real world implementations have lots of variation:
 - [SQLite][]:
   - `'..'`, (`".."`<sup>4</sup>) (two quotes `''` are used for escaping)
   - `X'..'`, `x'..'` hex string
+- [TiDB](https://docs.pingcap.com/tidb/stable/literal-values):
+  - `'..'`, `".."`<sup>2</sup> (backslash `\`<sup>1</sup> or repeated quote (`''` or `""`) used for escaping)
+  - `x'..'`, `X'..'` [hex string][mysql-hex]<sup>6</sup>
+  - `N'..'`, `n'..'` a string using a natural character set<sup>6</sup>
 - [Transact-SQL][]:
   - `'..'` (two single quotes `''` are used for escaping)
   - (`".."`<sup>3</sup>)
