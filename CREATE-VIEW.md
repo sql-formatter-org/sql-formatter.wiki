@@ -72,6 +72,15 @@ _No support for CREATE VIEW._
 
     CREATE [TEMPORARY | TEMP] VIEW [IF NOT EXISTS]
 
+[TiDB][]:
+
+    CREATE
+      [OR REPLACE]
+      [ALGORITHM = {UNDEFINED | MERGE | TEMPTABLE}]
+      [DEFINER = user]
+      [SQL SECURITY { DEFINER | INVOKER }]
+      VIEW
+
 [Transact-SQL][]:
 
     CREATE [OR ALTER | MATERIALIZED] VIEW
@@ -94,5 +103,6 @@ _No support for CREATE VIEW._
 [snowflake]: https://docs.snowflake.com/en/sql-reference/sql/create-view.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-ddl-create-view.html
 [sqlite]: https://www.sqlite.org/lang_createview.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-create-view
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/statements/create-view-transact-sql?view=sql-server-ver15
 [trino]: https://trino.io/docs/current/sql/create-view.html
