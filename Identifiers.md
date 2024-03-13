@@ -17,6 +17,7 @@ The differences from this are listed below:
 - [Snowflake][]: additionally `$` after first char allowed.
 - [Spark][]: _Seems like the usual syntax is allowed. But the docs are confusing._
 - [SQLite][sqlite-syntax-pdf]: _(no differences)_
+- [TiDB][]: Same as MySQL and MariaDB.
 - [Transact-SQL][]: `@` and `#` are allowed as first chars plus `$` in the rest. Also unicode letters are allowed.
   Though the beginning `@` signifies a local variable or parameter and `#` a temporary table or procedure.
 - [Trino][]: _(no differences)_<sup>4</sup>
@@ -40,6 +41,7 @@ There is a considerable variation in implementations:
 - `".."` [Snowflake][] (repeated `"` used for escaping)
 - `` `..` `` [Spark][] (repeated `` ` `` used for escaping)
 - `".."`, `` `..` ``, `[..]` [SQLite][sqlite-keywords] (repeated `"` or `` ` `` used for escaping)
+- `` `..` ``, (`".."`<sup>1</sup>) [TiDB][] (repeated `` ` `` used for escaping)
 - `".."`<sup>3</sup>, `[..]` [Transact-SQL][] (repeated `"` or `]` used for escaping)
 - `".."`<sup>4</sup> [Trino][] (repeated `"` used for escaping)
 
@@ -69,6 +71,7 @@ Notes:
 [spark]: https://spark.apache.org/docs/latest/sql-ref-identifier.html
 [sqlite-keywords]: https://www.sqlite.org/lang_keywords.html
 [sqlite-syntax-pdf]: https://www.pearsonhighered.com/assets/samplechapter/0/6/7/2/067232685X.pdf
+[tidb]: https://docs.pingcap.com/tidb/stable/schema-object-names
 [transact-sql]: https://docs.microsoft.com/en-us/sql/relational-databases/databases/database-identifiers?view=sql-server-ver15
 [trino]: https://github.com/trinodb/trino/blob/ca7dcaa873b9dd24185e9a69cecdd1dd8717694c/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L1175-L1189
 [dbfiddle]: https://dbfiddle.uk
