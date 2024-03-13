@@ -66,6 +66,10 @@ Other dialects have some variations:
 
     ORDER BY {expr [COLLATE collation] [ASC | DESC] [NULLS FIRST | NULLS LAST]} ["," ...]
 
+[TiDB][]:
+
+    ORDER BY {expr [ASC | DESC]} ["," ...]
+
 [Transact-SQL][]:
 
     ORDER BY {expr [COLLATE collation] [ASC | DESC]} ["," ...]
@@ -85,5 +89,6 @@ Other dialects have some variations:
 [snowflake]: https://docs.snowflake.com/en/sql-reference/constructs/order-by.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select.html
 [sqlite]: https://www.sqlite.org/lang_select.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-select
 [transact-sql]: https://docs.microsoft.com/en-US/sql/t-sql/queries/select-order-by-clause-transact-sql?view=sql-server-ver15
 [trino]: https://trino.io/docs/current/sql/select.html#order-by-clause
