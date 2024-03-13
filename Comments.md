@@ -38,6 +38,7 @@ Some dialects additionally support shell-style hash-comments:
 - [MariaDB](https://mariadb.com/kb/en/comment-syntax/)
 - [MySQL](https://dev.mysql.com/doc/refman/8.0/en/comments.html)
 - SingleStoreDB?
+- [TiDB](https://docs.pingcap.com/tidb/stable/comment-syntax)
 
 ## Double forward slash comments
 
@@ -66,6 +67,7 @@ Some dialects additionally support c-style slash-comments:
 - [Snowflake](https://community.snowflake.com/s/article/how-to-comment-or-uncomment-multiple-lines-in-the-sql-worksheet)
 - [Spark](https://stackoverflow.com/questions/68680440/commenting-in-spark-sql)
 - [SQLite](https://www.sqlite.org/lang_comment.html)
+- [TiDB](https://docs.pingcap.com/tidb/stable/comment-syntax)
 - [Transact-SQL](https://docs.microsoft.com/en-us/sql/t-sql/language-elements/slash-star-comment-transact-sql?view=sql-server-ver16)
 - [Trino](https://github.com/trinodb/trino/blob/c7b26825218d5d11e9469984977dee6856f362ff/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L1202)
 
