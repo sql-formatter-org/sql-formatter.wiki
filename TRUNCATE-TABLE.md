@@ -64,6 +64,10 @@ _No support for TRUNCATE_
 
 _No support for TRUNCATE_
 
+[TiDB][]:
+
+    TRUNCATE [TABLE] table_name
+
 [Transact-SQL][]:
 
     TRUNCATE TABLE table_name
@@ -86,5 +90,6 @@ _No support for TRUNCATE_
 [snowflake]: https://docs.snowflake.com/en/sql-reference/sql/truncate-table.html
 [spark]: https://spark.apache.org/docs/3.3.0/sql-ref-syntax-ddl-truncate-table.html
 [sqlite]: https://www.sqlite.org/lang.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-truncate
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/statements/truncate-table-transact-sql?view=sql-server-ver16
 [trino]: https://trino.io/docs/current/sql/truncate.html
