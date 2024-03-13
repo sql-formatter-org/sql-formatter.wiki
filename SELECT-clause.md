@@ -66,6 +66,15 @@ All dialects support that, but also quite a bit extra stuff:
 
     SELECT [ALL | DISTINCT]
 
+[TiDB][]:
+
+    SELECT
+      [ALL | DISTINCT | DISTINCTROW]
+      [HIGH_PRIORITY]
+      [STRAIGHT_JOIN]
+      [SQL_SMALL_RESULT] [SQL_BIG_RESULT] [SQL_BUFFER_RESULT]
+      [SQL_NO_CACHE] [SQL_CALC_FOUND_ROWS]
+
 [Transact-SQL][]:
 
     SELECT
@@ -91,5 +100,6 @@ All dialects support that, but also quite a bit extra stuff:
 [snowflake]: https://docs.snowflake.com/en/sql-reference/sql/select.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select.html
 [sqlite]: https://www.sqlite.org/lang_select.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-select
 [transact-sql]: https://docs.microsoft.com/en-US/sql/t-sql/queries/select-transact-sql?view=sql-server-ver15
 [trino]: https://trino.io/docs/current/sql/select.html
