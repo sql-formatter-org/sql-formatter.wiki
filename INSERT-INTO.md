@@ -76,6 +76,12 @@ All dialects (except Hive) suppurt this syntax, plus a bunch of extra stuff:
 
     REPLACE INTO table_name
 
+[TiDB][]:
+
+    INSERT [LOW_PRIORITY | DELAYED | HIGH_PRIORITY] [IGNORE] [INTO] table_name
+
+    REPLACE [LOW_PRIORITY | DELAYED] [INTO] table_name
+
 [Transact-SQL][]:
 
     INSERT [TOP ( expression ) [PERCENT]] [INTO] table_name
@@ -98,5 +104,6 @@ All dialects (except Hive) suppurt this syntax, plus a bunch of extra stuff:
 [snowflake]: https://docs.snowflake.com/en/sql-reference/sql/insert.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-dml-insert-table.html
 [sqlite]: https://www.sqlite.org/lang_insert.html
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-insert
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/statements/insert-transact-sql?view=sql-server-ver16
 [trino]: https://trino.io/docs/current/sql/insert.html
