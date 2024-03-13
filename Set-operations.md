@@ -83,6 +83,10 @@ SingleStoreDB ([union][singlestoredb-union], [intersect][singlestoredb-intersect
     | EXCEPT
     | INTERSECT
 
+[TiDB][]:
+
+    UNION [ALL | DISTINCT]
+
 [Transact-SQL][]:
 
       UNION [ALL]
@@ -111,5 +115,6 @@ SingleStoreDB ([union][singlestoredb-union], [intersect][singlestoredb-intersect
 [snowflake]: https://docs.snowflake.com/en/sql-reference/operators-query.html
 [spark]: https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select.html
 [sqlite]: https://www.sqlite.org/lang_select.html#compound_select_statements
+[tidb]: https://docs.pingcap.com/tidb/stable/sql-statement-select
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/set-operators-except-and-intersect-transact-sql?view=sql-server-ver15
 [trino]: https://trino.io/docs/current/sql/select.html#set-operations
