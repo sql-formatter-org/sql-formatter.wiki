@@ -54,7 +54,7 @@ The real world implementations have lots of variation:
   - `X'..'`, `x'..'` hex string
 - [TiDB](https://docs.pingcap.com/tidb/stable/literal-values):
   - `'..'`, `".."`<sup>2</sup> (backslash `\`<sup>1</sup> or repeated quote (`''` or `""`) used for escaping)
-  - `x'..'`, `X'..'` [hex string][mysql-hex]<sup>6</sup>
+  - `x'..'`, `X'..'` [hex string][tidb-hex]<sup>6</sup>
   - `N'..'`, `n'..'` a string using a natural character set<sup>6</sup>
 - [Transact-SQL][]:
   - `'..'` (two single quotes `''` are used for escaping)
@@ -91,5 +91,6 @@ The real world implementations have lots of variation:
 [spark]: https://spark.apache.org/docs/latest/sql-ref-literals.html#string-literal
 [sqlite]: https://www.sqlite.org/lang_expr.html#literal_values_constants_
 [sqlite-note]: https://www.sqlite.org/lang_keywords.html
+[tidb-hex]: https://docs.pingcap.com/tidb/stable/literal-values#hexadecimal-literals
 [transact-sql]: https://docs.microsoft.com/en-us/sql/t-sql/data-types/constants-transact-sql?view=sql-server-ver15
 [trino]: https://github.com/trinodb/trino/blob/ca7dcaa873b9dd24185e9a69cecdd1dd8717694c/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L1146-L1159
