@@ -115,6 +115,7 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - [Type cast][ssdb-cast]: `:>`, `!:>`
 
 #### [Snowflake][]:
+- [Assignment][snow-var]: `:=`
 - [Arithmethic][snow-math]: `%`
 - [Generator][snow-generator]: `=>`
 - [Path][snow-path]: `:`
@@ -209,6 +210,7 @@ Notes:
 [psql-trgm]: https://www.postgresql.org/docs/current/pgtrgm.html
 [psql-byte]: https://stackoverflow.com/questions/35807872/operator-in-postgres/35808554#35808554
 [snowflake]: https://docs.snowflake.com/en/sql-reference/functions-all.html
+[snow-var]: https://docs.snowflake.com/en/sql-reference/snowflake-scripting/let
 [snow-cast]: https://docs.snowflake.com/en/sql-reference/functions/cast.html#cast
 [snow-generator]: https://docs.snowflake.com/en/sql-reference/functions/generator.html#generator
 [snow-math]: https://docs.snowflake.com/en/sql-reference/operators-arithmetic.html
