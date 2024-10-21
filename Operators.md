@@ -118,6 +118,7 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - [Assignment][snow-var]: `:=`
 - [Arithmethic][snow-math]: `%`
 - [Generator][snow-generator]: `=>`
+- [Lambda][snow-lambda]: `->`
 - [Path][snow-path]: `:`
 - [String concatenation][snow-string]: `||`
 - [Type cast][snow-cast]: `::`
@@ -213,6 +214,7 @@ Notes:
 [snow-var]: https://docs.snowflake.com/en/sql-reference/snowflake-scripting/let
 [snow-cast]: https://docs.snowflake.com/en/sql-reference/functions/cast.html#cast
 [snow-generator]: https://docs.snowflake.com/en/sql-reference/functions/generator.html#generator
+[snow-lambda]: https://docs.snowflake.com/en/user-guide/querying-semistructured#lambda-expressions
 [snow-math]: https://docs.snowflake.com/en/sql-reference/operators-arithmetic.html
 [snow-path]: https://docs.snowflake.com/en/sql-reference/functions/get_path.html#get-path
 [snow-string]: https://docs.snowflake.com/en/sql-reference/functions/concat.html#concat
