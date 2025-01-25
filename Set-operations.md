@@ -42,7 +42,7 @@ All dialects support `UNION`, with rest there are variations:
 [PL/SQL][]:
 
       UNION [ALL]
-    | EXCEPT
+    | MINUS
     | INTERSECT
 
 [PostgreSQL][]:
