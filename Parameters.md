@@ -32,7 +32,7 @@ These come in the form of single question mark (`?`), supported by:
 - [DB2][]: colon (`:`) followed by name (the name can include letters, numbers, and the symbols `@`, `#`, `$`, and `_`)
 - [DB2i][]: colon (`:`) followed by name.
 - [N1QL][]: `$` followed by unquoted [identifier][]
-- [PL/SQL][]: colon (`:`) followed by [identifier][]. (The linked documentation says otherwise, but [issue 822](https://github.com/sql-formatter-org/sql-formatter/issues/822) says otherwise.)
+- [PL/SQL][]: colon (`:`) followed by [identifier][]. (The linked documentation says only alphanumeric chars are allowed, but [issue 822](https://github.com/sql-formatter-org/sql-formatter/issues/822) says that `$` and `#` characters are also supported like in normal identifiers.)
 - [SQLite][]: `$`, `@` or `:` followed by unquoted [identifier][]
 - [Transact-SQL][]: `@` or `:`<sup>3</sup> followed by [identifier][] (either quoted or unquoted)
 
