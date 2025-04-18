@@ -15,6 +15,12 @@ The real world implementations have lots of variation:
   - `UX'..'` a Unicode hex string / UCS-2 graphic string (no escaping)
   - `U&'..'` [a Unicode string][db2-unicode] (two single quotes `''` are used for escaping)
 - [DB2i][]: The same as DB2, but `U&'..'` seems to be not supported.
+- [DuckDB][]:
+  - `'..'` (two single quotes `''` are used for escaping)
+  - `E'..'`, `e'..'` string with C-style escapes (backslash `\` or repeated single-quote `''` used for escaping)
+  - `$$..$$`, `$delim$..$delim$` dollar-quoted string with optional custom delimiters
+  - `B'..'`, `b'..'` bit string
+  - `X'..'`, `x'..'` hex string
 - [Hive][]: `'..'`, `".."` (backslash `\` used for escaping)
 - [MariaDB][]:
   - `'..'`, `".."`<sup>2</sup> (backslash `\`<sup>1</sup> or repeated single-quote `''` used for escaping)
@@ -78,6 +84,7 @@ The real world implementations have lots of variation:
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=elements-constants#r0000731__title__6
 [db2-unicode]: https://www.ibm.com/docs/en/db2/11.5?topic=database-language-aware-collation
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=elements-constants
+[duckdb]: https://duckdb.org/docs/stable/sql/data_types/literal_types
 [hive]: https://cwiki.apache.org/confluence/display/hive/languagemanual%20types#LanguageManualTypes-StringsstringStrings
 [mariadb]: https://mariadb.com/kb/en/string-literals/
 [mariadb-hex]: https://mariadb.com/kb/en/hexadecimal-literals/
