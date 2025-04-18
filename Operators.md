@@ -35,6 +35,21 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - String concatenation: `CONCAT`, `||`
 - [Named arguments][db2i-arg]: `=>`
 
+#### [DuckDB](https://duckdb.org/docs/stable/sql/expressions/overview):
+
+- [Arithmetic](https://duckdb.org/docs/stable/sql/functions/numeric): `//`, `%`, `**`, `^`, `!`
+- [Bitwise](https://duckdb.org/docs/stable/sql/functions/bitstring): `&`, `|`, `XOR`, `~`, `<<`, `>>`
+- [Cast](https://duckdb.org/docs/stable/sql/expressions/cast): `::`
+- [Comparison](https://duckdb.org/docs/stable/sql/expressions/comparison_operators): `==`, `IS [NOT] DISTINCT FROM`
+- [Lambda](https://duckdb.org/docs/stable/sql/functions/lambda): `->`
+- [List](https://duckdb.org/docs/stable/sql/functions/list): `list[i]`, `list[a:b]`, `list[a:b:c]`
+- [Map](https://duckdb.org/docs/stable/sql/functions/map): `map[key]`
+- [Pattern matching](https://duckdb.org/docs/stable/sql/functions/pattern_matching): `~~`, `!~~`, `~~*`, `!~~*`, `~~~`
+- [Regular expressions](https://duckdb.org/docs/stable/sql/dialect/postgresql_compatibility#behavior-of-regular-expression-match-operators): `~`, `!~`, `~*`, `!~*`
+- [Struct](https://duckdb.org/docs/stable/sql/functions/struct): `struct[key]`, `struct[i]`, `struct.key`
+- [String](https://duckdb.org/docs/stable/sql/functions/char): `^@`, `||`, `string[i]`, `string[a:b]`, `SIMILAR TO`
+- [Union](https://duckdb.org/docs/stable/sql/functions/union): `union.tag`
+
 #### [Hive](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF):
 
 - Arithmetic: `%`, `DIV`
