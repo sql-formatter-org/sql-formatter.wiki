@@ -21,6 +21,7 @@ The real world implementations have lots of variation:
   - `$$..$$`, `$delim$..$delim$` dollar-quoted string with optional custom delimiters
   - `B'..'`, `b'..'` bit string
   - `X'..'`, `x'..'` hex string
+  - Also two strings literals separated by newline are treated as implicitly concatenated.
 - [Hive][]: `'..'`, `".."` (backslash `\` used for escaping)
 - [MariaDB][]:
   - `'..'`, `".."`<sup>2</sup> (backslash `\`<sup>1</sup> or repeated single-quote `''` used for escaping)
