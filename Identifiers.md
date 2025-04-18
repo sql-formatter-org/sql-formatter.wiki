@@ -6,6 +6,7 @@ The differences from this are listed below:
 - [BigQuery][]: single dashes (`-`) can be used, but not at the beginning or end.
 - [DB2][]: first char can be an uppercase letter (a lowercase letter gets converted to uppercase). My testing in [dbfiddle][] shows that `@`, `#`, or `$` characters can be used anywhere inside an identifier.
 - [DB2i][]: like DB2. The [IBM i docs][db2lib] state that only the first char can be `@`, `#`, or `$`, but [#550][issue550] suggests that these can also appear after first character.
+- [DuckDB][]: additionally `$` after first char.<sup>1</sup>
 - [Hive][]: _(no differences)_
 - [MariaDB][]: no first-letter restrictions. The characters `[a-zA-Z0-9_$]` and unicode letters are allowed everywhere. Can begin with digit, but can't only contain digits.
 - [MySQL][]: same as MariaDB.
@@ -22,6 +23,11 @@ The differences from this are listed below:
   Though the beginning `@` signifies a local variable or parameter and `#` a temporary table or procedure.
 - [Trino][]: _(no differences)_<sup>4</sup>
 
+Notes:
+
+1. Tested DuckDB syntax on their playground: https://shell.duckdb.org/
+
+
 ## Delimited identifiers
 
 SQL standard specifies double-quotes `".."` for delimited identifiers.
@@ -30,6 +36,7 @@ There is a considerable variation in implementations:
 - `` `..` `` [BigQuery][]
 - `".."` [DB2][] (repeated `"` used for escaping)
 - `".."` [DB2i][] It seems that escaping is not supported. Also a single quote `'` can be configured for quoting.
+- `".."` [DuckDB][] (repeated `"` used for escaping)
 - `` `..` `` [Hive][] (repeated `` ` `` used for escaping)
 - `` `..` ``, (`".."`<sup>1</sup>, `[..]`<sup>2</sup>) [MariaDB][] (repeated `` ` `` used for escaping)
 - `` `..` ``, (`".."`<sup>1</sup>) [MySQL][] (repeated `` ` `` used for escaping)
@@ -75,3 +82,4 @@ Notes:
 [transact-sql]: https://docs.microsoft.com/en-us/sql/relational-databases/databases/database-identifiers?view=sql-server-ver15
 [trino]: https://github.com/trinodb/trino/blob/ca7dcaa873b9dd24185e9a69cecdd1dd8717694c/core/trino-parser/src/main/antlr4/io/trino/sql/parser/SqlBase.g4#L1175-L1189
 [dbfiddle]: https://dbfiddle.uk
+[duckdb]: https://duckdb.org/docs/stable/sql/dialect/keywords_and_identifiers
