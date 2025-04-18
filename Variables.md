@@ -1,6 +1,7 @@
 - [BigQuery][]: identifier syntax, and `@@variable` for [system variables][bigquery-system-var].
 - [DB2][]: identifier syntax
 - [DB2i][]: identifier syntax
+- [DuckDB][]: identifier syntax
 - [Hive][]: `${hivevar:name}`, `${hiveconf:name}`, `${system:name}` or `${name}`. These are substitution variables (as in Oracle SQL terminology).
   They behave more like string-interpolation, that is, the values aren't automatically escaped by the system.
   A common example is to place the variable inside a string: `SELECT * FROM users WHERE name = '${hivevar:USER_NAME}'`.
@@ -31,6 +32,7 @@ Notes:
 [bigquery-system-var]: https://cloud.google.com/bigquery/docs/reference/system-variables
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=statements-references-sql-parameters-sql-variables-global-variables
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=pl-references-sql-parameters-sql-variables
+[duckdb]: https://duckdb.org/docs/stable/sql/statements/set_variable
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+VariableSubstitution
 [hive-stackoverflow]: https://stackoverflow.com/questions/12464636/how-to-set-variables-in-hive-scripts
 [mariadb]: https://mariadb.com/kb/en/user-defined-variables/
