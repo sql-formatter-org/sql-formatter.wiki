@@ -49,6 +49,7 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - [Struct](https://duckdb.org/docs/stable/sql/functions/struct): `struct[key]`, `struct[i]`, `struct.key`
 - [String](https://duckdb.org/docs/stable/sql/functions/char): `^@`, `||`, `string[i]`, `string[a:b]`, `SIMILAR TO`
 - [Union](https://duckdb.org/docs/stable/sql/functions/union): `union.tag`
+- [INET extension](https://duckdb.org/docs/stable/extensions/inet.html#-predicate): `>>=`, `<<=`
 
 #### [Hive](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF):
 
