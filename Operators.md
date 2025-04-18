@@ -44,6 +44,7 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - [Lambda](https://duckdb.org/docs/stable/sql/functions/lambda): `->`
 - [List](https://duckdb.org/docs/stable/sql/functions/list): `list[i]`, `list[a:b]`, `list[a:b:c]`
 - [Map](https://duckdb.org/docs/stable/sql/functions/map): `map[key]`
+- [Named function params](https://duckdb.org/docs/stable/sql/statements/create_macro): `:=`, `=>`
 - [Pattern matching](https://duckdb.org/docs/stable/sql/functions/pattern_matching): `~~`, `!~~`, `~~*`, `!~~*`, `~~~`
 - [Regular expressions](https://duckdb.org/docs/stable/sql/dialect/postgresql_compatibility#behavior-of-regular-expression-match-operators): `~`, `!~`, `~*`, `!~*`
 - [Struct](https://duckdb.org/docs/stable/sql/functions/struct): `struct[key]`, `struct[i]`, `struct.key`
