@@ -12,6 +12,12 @@ All dialects support that, but also quite a bit extra stuff:
 
     SELECT [ALL | DISTINCT]
 
+[DuckDB][]:
+
+    SELECT [ALL | DISTINCT [ON ( expression [, ...] )]]
+
+DuckDB also supports prefix aliases in the form of `SELECT alias1: expr, alias2 : expr`
+
 [Hive][]:
 
     SELECT [ALL | DISTINCT]
@@ -89,6 +95,7 @@ All dialects support that, but also quite a bit extra stuff:
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=subselect-select-clause
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=subselect-select-clause
+[duckdb]: https://duckdb.org/docs/stable/sql/query_syntax/select
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Select
 [mariadb]: https://mariadb.com/kb/en/select/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
