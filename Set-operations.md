@@ -108,6 +108,7 @@ SingleStoreDB ([union][singlestoredb-union], [intersect][singlestoredb-intersect
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#query-expression-body
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#set_clause
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=queries-fullselect
+[duckdb]: https://duckdb.org/docs/stable/sql/query_syntax/setops#syntax
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Union
 [mariadb]: https://mariadb.com/kb/en/joins-subqueries/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
