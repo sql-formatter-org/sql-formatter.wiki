@@ -18,6 +18,15 @@ There's a considerable variation is dialects:
     super_groups:
       [ROLLUP | CUBE] "(" expr ["," ...] ")"
 
+[DuckDB][]:
+
+    GROUP BY { ALL | grouping_expr "," ... }
+
+    grouping_expr:
+      | expr
+      | GROUPING SETS "(" "(" expr ["," ...] ")" ["," ...] ")"
+      | { CUBE | ROLLUP } "(" expr [", " ...] ")"
+
 [Hive][]:
 
     GROUP BY expr ["," ...] [GROUPING SETS "(" expr ["," ...] ")"] [WITH ROLLUP | WITH CUBE]
@@ -117,6 +126,7 @@ There's a considerable variation is dialects:
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#group_by_clause
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=subselect-group-by-clause
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=subselect-group-by-clause
+[duckdb]: https://duckdb.org/docs/stable/sql/query_syntax/groupby
 [hive]: https://cwiki.apache.org/confluence/display/Hive/Enhanced+Aggregation%2C+Cube%2C+Grouping+and+Rollup
 [mariadb]: https://mariadb.com/kb/en/select/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
