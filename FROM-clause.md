@@ -34,6 +34,12 @@ Does not support `NATURAL JOIN`.
 
 Additionally supports `[LEFT|RIGHT] EXCEPTION JOIN`
 
+[DuckDB][]:
+
+Additionally supports `ASOF JOIN` (which supports the same syntax as `NATURAL ... JOIN`).
+
+Additionally supports `POSITIONAL JOIN`.
+
 [Hive][]:
 
 Does not support `NATURAL JOIN` and `USING` specification.
@@ -127,6 +133,7 @@ Supports the full standard.
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#join_types
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=clause-joined-table
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=clause-joined-table
+[duckdb]: https://duckdb.org/docs/stable/sql/query_syntax/from
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Joins
 [mariadb]: https://mariadb.com/kb/en/join-syntax/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/join.html
