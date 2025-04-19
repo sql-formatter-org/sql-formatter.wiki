@@ -22,6 +22,12 @@ Every dialect however supports either `LIMIT OFFSET` or `OFFSET FETCH` syntax.
     [OFFSET count {ROW | ROWS}]
     [FETCH {FIRST | NEXT} count {ROW | ROWS} ONLY]
 
+[DuckDB][]:
+
+    LIMIT count [OFFSET offset]
+
+The LIMIT value can also be expressed as a percentage, like `LIMIT 10%`.
+
 [Hive][]:
 
     LIMIT [offset ","] count
@@ -122,6 +128,7 @@ Notes:
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#limit_and_offset_clause
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=subselect-fetch-clause
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=subselect-fetch-clause
+[duckdb]: https://duckdb.org/docs/stable/sql/query_syntax/limit
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+Select#LanguageManualSelect-LIMITClause
 [mariadb]: https://mariadb.com/kb/en/select/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
