@@ -5,19 +5,22 @@ Some SQL dialects have special syntax for creating and manipulating Array and Ma
 Array literals `[1, "two", 3]`. Supported by:
 
 - [BigQuery][bigquery-literals].
-- [N1QL][n1ql-literals].
+- [DuckDB](https://duckdb.org/docs/stable/sql/data_types/list)
+- [N1QL][n1ql-literals]
 
 Array literals `ARRAY[1, 2, 3]`. Supported by:
 
 - [BigQuery][bigquery-literals].
 - [DB2][db2-literals].
 - [DB2i][db2i-literals].
+- [DuckDB](https://shell.duckdb.org/)
 - [PostgreSQL][postgres-literals].
 - [Trino][]
 
 Map literals in JSON style `{"foo": 1, "bar": "John"}`. Supported by:
 
 - [N1QL][n1ql-literals].
+- [DuckDB][duckdb-struct]: keys can be `key`, `"key"`, `'key'`.
 
 ## Accessors
 
@@ -27,24 +30,32 @@ Supported by:
 
 - [DB2][]
 - [DB2i][]
+- [DuckDB][duckdb-struct]<sup>1</sup>
 - [Hive][]
 - [Spark][]
 - [N1QL][]
 - [PostgreSQL][]
-- [Snowflake][]<sup>1</sup>
+- [Snowflake][]<sup>2</sup>
 - [Trino][]
 
 Array subscript operator `arr[OFFSET(5)]`. Supported by:
 
 - [BigQuery][]
 
+Array slice operator `arr[a:b]`. Supported by:
+
+- [DuckDB][duckdb-list]
+
 Notes:
 
-1. Snowflake also supports a dot syntax to access the values of keys. The first key has to be extracted with `:` after that, `.` can be used to access deeper nested values. 
+1. DuckDB also supports a dot syntax to access values of structs.
+2. Snowflake also supports a dot syntax to access the values of keys. The first key has to be extracted with `:` after that, `.` can be used to access deeper nested values. 
 
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/operators#array_subscript_operator
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF#LanguageManualUDF-OperatorsonComplexTypes
 [spark]: https://stackoverflow.com/questions/34916038/sparksql-sql-syntax-for-nth-item-in-array
+[duckdb-struct]: https://duckdb.org/docs/stable/sql/data_types/struct
+[duckdb-list]: https://duckdb.org/docs/stable/sql/data_types/list
 [n1ql-literals]: https://docs.couchbase.com/server/current/n1ql/n1ql-language-reference/datatypes.html#arrays
 [n1ql]: https://docs.couchbase.com/server/current/n1ql/n1ql-language-reference/nestedops.html#field-selection
 [postgresql]: https://www.postgresql.org/docs/current/arrays.html#ARRAYS-ACCESSING
