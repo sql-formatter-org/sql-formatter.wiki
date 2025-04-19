@@ -18,6 +18,12 @@ All dialects support `UNION`, with rest there are variations:
     | EXCEPT [ALL]
     | INTERSECT [ALL]
 
+[DuckDB][]:
+
+      UNION [ALL | BY NAME]
+    | EXCEPT [ALL]
+    | INTERSECT [ALL]
+
 [Hive][]:
 
     UNION [ALL | DISTINCT]
