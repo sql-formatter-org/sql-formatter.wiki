@@ -50,6 +50,15 @@ No dialect fully supports the standard:
         DEFAULT expr
         [USING identifier]
 
+[DuckDB][]:
+
+    WITH [RECURSIVE] common_table_expression ["," ...]
+
+    common_table_expression:
+      identifier [ "(" column_name_list ")" ]
+      [ USING KEY "(" column_name_list ")" ]
+      AS [ [ NOT ] MATERIALIZED ] { query_expression | "(" query_expression ")" }
+
 [Hive][]:
 
     WITH common_table_expression ["," ...]
@@ -178,6 +187,7 @@ No dialect fully supports the standard:
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#with_clause
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=queries-select-statement
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=queries-select-statement
+[duckdb]: https://duckdb.org/docs/stable/sql/query_syntax/with
 [hive]: https://cwiki.apache.org/confluence/display/Hive/Common+Table+Expression
 [mariadb]: https://mariadb.com/kb/en/with/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/with.html
