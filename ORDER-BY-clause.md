@@ -32,6 +32,12 @@ Other dialects have some variations:
         ORDER OF table_name
       | expr [ASC | DESC] [NULLS FIRST | NULLS LAST]
 
+[DuckDB][]:
+
+    ORDER BY ALL [ASC | DESC] [NULLS FIRST | NULLS LAST]
+
+    ORDER BY expr [ASC | DESC] [NULLS FIRST | NULLS LAST] ["," ...]
+
 [Hive][] and [Spark][] provide ORDER BY, SORT BY, CLUSTER BY, DISTRIBUTE BY:
 
     ORDER BY {column [ASC | DESC] [NULLS FIRST | NULLS LAST]} ["," ...]
@@ -78,6 +84,7 @@ Other dialects have some variations:
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/query-syntax#order_by_clause
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=subselect-order-by-clause
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=subselect-order-by-clause
+[duckdb]: https://duckdb.org/docs/stable/sql/query_syntax/orderby
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+SortBy
 [mariadb]: https://mariadb.com/kb/en/select/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/select.html
