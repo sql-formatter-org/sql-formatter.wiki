@@ -12,6 +12,10 @@ No such statement in SQL standard, but it's widely supported across implementati
       [RESTRICT WHEN DELETE TRIGGERS]
       IMMEDIATE
 
+[DuckDB][]:
+
+    TRUNCATE table_name
+
 [Hive][]:
 
     TRUNCATE [TABLE] table_name
@@ -79,6 +83,7 @@ _No support for TRUNCATE_
 
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/dml-syntax#truncate_table_statement
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-truncate
+[duckdb]: https://duckdb.org/docs/stable/sql/statements/delete#thetruncate-statement
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DDL#LanguageManualDDL-TruncateTable
 [mariadb]: https://mariadb.com/kb/en/truncate-table/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/truncate-table.html
