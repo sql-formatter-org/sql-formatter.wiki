@@ -22,6 +22,13 @@ This base syntax is pretty well supported (except in Spark):
       [WHERE condition | WHERE CURRENT OF cursor_name]
       [WITH {RR | RS | CS | UR}]
 
+[DuckDB][]:
+
+    UPDATE table_name [[AS] alias]
+    SET set_clause_list
+    [FROM tables]
+    [WHERE expr]
+
 [Hive][]:
 
     UPDATE table_name
@@ -138,6 +145,7 @@ _No support for UPDATE_
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_14_13_update_statement_searched
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/dml-syntax#update_statement
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-update
+[duckdb]: https://duckdb.org/docs/stable/sql/statements/update
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DML#LanguageManualDML-Update
 [mariadb]: https://mariadb.com/kb/en/update/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/update.html
