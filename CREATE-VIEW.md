@@ -12,6 +12,10 @@ Dialects have considerable variation:
 
     CREATE [OR REPLACE] VIEW
 
+[DuckDB][]:
+
+    CREATE [OR REPLACE] [TEMP | TEMPORARY] VIEW [IF NOT EXISTS]
+
 [Hive][]:
 
     CREATE [MATERIALIZED] VIEW [IF NOT EXISTS]
@@ -92,6 +96,7 @@ _No support for CREATE VIEW._
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_11_22_view_definition
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language#create_view_statement
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-create-view
+[duckdb]: https://duckdb.org/docs/stable/sql/statements/create_view
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DDL#LanguageManualDDL-Create/Drop/AlterView
 [mariadb]: https://mariadb.com/kb/en/create-view/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/create-view.html
