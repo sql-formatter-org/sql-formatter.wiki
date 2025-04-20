@@ -30,6 +30,14 @@ Non-standard additional select clauses in various dialects.
 
     { WAIT FOR OUTCOME | SKIP LOCKED DATA | USE CURRENTLY COMMITTED }
 
+[DuckDB][]:
+
+    USING SAMPLE size ["%" | PERCENT | ROWS] ["(" sampling_method ["," seed] ")"]
+
+    USING SAMPLE sampling_method "(" size ["%" | PERCENT | ROWS] ")" [REPEATABLE "(" seed ")"]
+
+    QUALIFY window_function_expression
+
 [Oracle][]:
 
     FOR UPDATE
@@ -53,6 +61,7 @@ TODO: Check all other dialects.
 
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=statement-update-clause
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=statement-update-clause
+[duckdb]: https://duckdb.org/docs/stable/sql/query_syntax/sample
 [oracle]: https://docs.oracle.com/database/121/SQLRF/statements_10002.htm#i2126016
 [postgres]: https://www.postgresql.org/docs/current/sql-select.html
 [tsql]: https://learn.microsoft.com/en-US/sql/t-sql/queries/select-transact-sql?view=sql-server-ver15#syntax
