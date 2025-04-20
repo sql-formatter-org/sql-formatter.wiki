@@ -12,6 +12,10 @@ Dialects have considerable variation:
 
     CREATE [GLOBAL TEMPORARY] TABLE
 
+[DuckDB][]:
+
+    CREATE [OR REPLACE] [TEMP | TEMPORARY] TABLE [IF NOT EXISTS]
+
 [Hive][]:
 
     CREATE [TEMPORARY] [EXTERNAL] TABLE [IF NOT EXISTS]
@@ -84,6 +88,7 @@ _No support for CREATE TABLE._
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_11_3_table_definition
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language#create_table_statement
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-create-table
+[duckdb]: https://duckdb.org/docs/stable/sql/statements/create_table
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DDL#LanguageManualDDL-CreateTableCreate/Drop/TruncateTable
 [mariadb]: https://mariadb.com/kb/en/create-table/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/create-table.html
