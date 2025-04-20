@@ -12,6 +12,10 @@ Dialects have considerable variation:
 
     DROP TABLE [HIERARCHY] table_name
 
+[DuckDB][]:
+
+    DROP TABLE [IF EXISTS] table_name [CASCADE | RESTRICT]
+
 [Hive][]:
 
     DROP TABLE [IF EXISTS] table_name [PURGE]
@@ -75,6 +79,7 @@ _No support for DROP TABLE._
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_11_21_drop_table_statement
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language#drop_table_statement
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-drop
+[duckdb]: https://duckdb.org/docs/stable/sql/statements/drop
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DDL#LanguageManualDDL-DropTable
 [mariadb]: https://mariadb.com/kb/en/drop-table/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/drop-table.html
