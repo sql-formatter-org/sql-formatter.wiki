@@ -34,6 +34,10 @@ No such statement in SQL standard, but it's supported in several implementations
       | DELETE
       | INSERT [columns_list] VALUES values_list
 
+[DuckDB][]:
+
+_No support for MERGE_
+
 [Hive][]:
 
     MERGE INTO table_name [[AS] alias]
@@ -154,6 +158,7 @@ _No support for MERGE_
 
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/dml-syntax#merge_statement
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-merge
+[duckdb]: https://duckdb.org/docs/stable/sql/introduction
 [hive]: https://cwiki.apache.org/confluence/pages/viewpage.action?pageId=82903069#LanguageManualDML-Merge
 [mariadb]: https://mariadb.com/kb/en/truncate-table/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/truncate-table.html
