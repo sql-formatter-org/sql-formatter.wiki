@@ -1,7 +1,7 @@
 [SQL standard][] specifies the following CREATE TABLE syntax:
 
     CREATE [{GLOBAL | LOCAL} TEMPORARY] TABLE
-https://github.com/sql-formatter-org/sql-formatter/wiki/_new
+
 Dialects have considerable variation:
 
 [BigQuery][]:
