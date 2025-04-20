@@ -19,6 +19,13 @@ This base syntax is pretty well supported (except in Spark):
       [WHERE condition | WHERE CURRENT OF cursor_name]
       [WITH {RR | RS | CS | UR}]
 
+[DuckDB][]:
+
+    DELETE FROM table_name
+    [USING from_items]
+    [WHERE expr]
+    [RETURNING returning_clause]
+
 [Hive][]:
 
     DELETE FROM table_name
@@ -125,6 +132,7 @@ _No support for DELETE_
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_14_8_delete_statement_searched
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/dml-syntax#delete_statement
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-delete
+[duckdb]: https://duckdb.org/docs/stable/sql/statements/delete
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DML#LanguageManualDML-Delete
 [mariadb]: https://mariadb.com/kb/en/delete/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/delete.html
