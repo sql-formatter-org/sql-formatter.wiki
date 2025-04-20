@@ -105,6 +105,25 @@ Things are getting pretty crazy in the actual implementations:
       | SET [NO] ORDER
       | RESTART [WITH number]
 
+[DuckDB]:
+
+    ALTER TABLE table_name alter_table_action
+
+    alter_table_action:
+        ADD [COLUMN] [IF NOT EXISTS] name type contraints
+      | ADD PRIMARY KEY "(" column ["," ...] ")"
+      | DROP [COLUMN] [IF EXISTS] name
+      | ALTER [COLUMN] name alter_column_action
+      | RENAME [COLUMN] name TO name
+      | RENAME TO table_name
+
+    alter_column_action:
+        [SET [DATA]] TYPE type [COLLATE name] [USING expr]
+      | SET DEFAULT expr
+      | DROP DEFAULT
+      | SET NOT NULL
+      | DROP NOT NULL
+
 [Hive][]:
 
     ALTER TABLE table_name alter_table_action
@@ -973,6 +992,7 @@ _No support for ALTER TABLE._
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#_11_10_alter_table_statement
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/data-definition-language#alter_table_set_options_statement
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-alter-table
+[duckdb]: https://duckdb.org/docs/stable/sql/statements/alter_table
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DDL
 [mariadb]: https://mariadb.com/kb/en/alter-table/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/alter-table.html
