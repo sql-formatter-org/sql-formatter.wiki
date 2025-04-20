@@ -12,6 +12,10 @@ All dialects (except Hive) suppurt this syntax, plus a bunch of extra stuff:
 
     INSERT INTO table_name
 
+[DuckDB][]:
+
+    INSERT [OR REPLACE] INTO table_name
+
 [Hive][]:
 
     INSERT INTO TABLE table_name
@@ -93,6 +97,7 @@ All dialects (except Hive) suppurt this syntax, plus a bunch of extra stuff:
 [sql standard]: https://jakewheat.github.io/sql-overview/sql-2008-foundation-grammar.html#insert-statement
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/dml-syntax#insert_statement
 [db2]: https://www.ibm.com/docs/en/db2/9.7?topic=statements-insert
+[duckdb]: https://duckdb.org/docs/stable/sql/statements/insert
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DML#LanguageManualDML-InsertingvaluesintotablesfromSQL
 [mariadb]: https://mariadb.com/kb/en/insert/
 [mysql]: https://dev.mysql.com/doc/refman/8.0/en/insert.html
