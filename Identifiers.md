@@ -16,7 +16,7 @@ The differences from this are listed below:
 - [Redshift][]: also unicode letters are allowed. `#` is allowed as the first char of [temporary table names][redshift-temp].
 - SingleStoreDB: Same as MariaDB.<sup>5</sup>
 - [Snowflake][]: additionally `$` after first char allowed.
-- [Spark][]: _Seems like the usual syntax is allowed. But the docs are confusing._
+- [Spark][]: no first-letter restrictions. The characters `[a-zA-Z0-9_]` are allowed everywhere. Can begin with digit, but can't only contain digits. _The docs are confusing..._
 - [SQLite][sqlite-syntax-pdf]: _(no differences)_
 - [TiDB][]: Same as MySQL and MariaDB.
 - [Transact-SQL][]: `@` and `#` are allowed as first chars plus `$` in the rest. Also unicode letters are allowed.
