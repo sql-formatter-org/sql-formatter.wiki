@@ -42,6 +42,7 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - [Cast](https://duckdb.org/docs/stable/sql/expressions/cast): `::`
 - [Comparison](https://duckdb.org/docs/stable/sql/expressions/comparison_operators): `==`, `IS [NOT] DISTINCT FROM`
 - [Lambda](https://duckdb.org/docs/stable/sql/functions/lambda): `->`
+- [JSON](https://duckdb.org/docs/stable/data/json/json_functions): `->`, `->>`
 - [List](https://duckdb.org/docs/stable/sql/functions/list): `list[i]`, `list[a:b]`, `list[a:b:c]`
 - [Map](https://duckdb.org/docs/stable/sql/functions/map): `map[key]`
 - [Named function params](https://duckdb.org/docs/stable/sql/statements/create_macro): `:=`, `=>`
