@@ -37,6 +37,7 @@ Supported by:
 - [PostgreSQL][]
 - [Snowflake][]<sup>2</sup>
 - [Trino][]
+- [Redshift][]
 
 Array subscript operator `arr[OFFSET(5)]`. Supported by:
 
@@ -67,3 +68,4 @@ Notes:
 [db2-literals]: https://www.ibm.com/docs/en/db2/11.5?topic=expressions-array-constructor
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=expressions-array-element-specification
 [db2i-literals]: https://www.ibm.com/docs/en/i/7.5?topic=expressions-array-constructor
+[redshift]: https://docs.aws.amazon.com/redshift/latest/dg/query-super.html
