@@ -15,6 +15,7 @@ Array literals `ARRAY[1, 2, 3]`. Supported by:
 - [DB2i][db2i-literals].
 - [DuckDB](https://shell.duckdb.org/)
 - [PostgreSQL][postgres-literals].
+- [Redshift](https://github.com/sql-formatter-org/sql-formatter/issues/884)
 - [Trino][]
 
 Map literals in JSON style `{"foo": 1, "bar": "John"}`. Supported by:
