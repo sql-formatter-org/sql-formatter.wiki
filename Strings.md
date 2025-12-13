@@ -8,6 +8,7 @@ The real world implementations have lots of variation:
   - `RB".."`, `br'''..'''` the same as above, raw and binary (backslashes not used for escaping)
 - [ClickHouse][]:
   - `'..'` (two single quotes `''` or backslash `\` used for escaping)
+  - `$$..$$`, `$delim$..$delim$` dollar-quoted string with optional custom delimiters
 - [DB2][]:
   - `'..'` (two single quotes `''` are used for escaping)
   - `X'..'` a hex string (no escaping)
