@@ -19,6 +19,14 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 - [Comparison][bigquery-comp]: `IS [NOT] DISTINCT FROM`
 - String/Array concatenation: `||`
 
+#### [ClickHouse](https://clickhouse.com/docs/sql-reference/operators)
+
+- Arithmetic: `%`
+- Comparison: `==`, `<=>`
+- Conditional: `a ? b : c`
+- Concatenation: `||`
+- Lambda: `->`
+
 #### [DB2](https://www.ibm.com/docs/en/db2/11.5?topic=elements-expressions):
 
 - [Arithmetic][db2-exp]: `**`,  `%`
