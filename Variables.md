@@ -1,4 +1,5 @@
 - [BigQuery][]: identifier syntax, and `@@variable` for [system variables][bigquery-system-var].
+- ClickHouse: _N/A_
 - [DB2][]: identifier syntax
 - [DB2i][]: identifier syntax
 - [DuckDB][]: identifier syntax
