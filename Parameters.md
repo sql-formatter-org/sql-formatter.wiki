@@ -31,6 +31,7 @@ These come in the form of single question mark (`?`), supported by:
 ## Named parameters
 
 - [BigQuery][]: `@` followed by [identifier][] (either quoted or unquoted)
+- [ClickHouse][]: `{name: DataType}`
 - [DB2][]: colon (`:`) followed by name (the name can include letters, numbers, and the symbols `@`, `#`, `$`, and `_`)
 - [DB2i][]: colon (`:`) followed by name.
 - [DuckDB][]: `$` followed by quoted- or unquoted identifier (can't contain further `$` characters).<sup>3</sup>
@@ -48,6 +49,7 @@ These come in the form of single question mark (`?`), supported by:
 
 [identifier]: ./identifiers
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#query_parameters
+[clickhouse]: https://clickhouse.com/docs/sql-reference/syntax#defining-and-using-query-parameters
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=statements-prepare#r0000975__title__7
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=variables-in-dynamic-sql
 [duckdb]: https://duckdb.org/docs/stable/sql/query_syntax/prepared_statements
