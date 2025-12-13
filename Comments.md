@@ -36,6 +36,7 @@ Some dialects additionally support shell-style hash-comments:
 ```
 
 - [BigQuery](https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#comments)
+- [ClickHouse](https://clickhouse.com/docs/sql-reference/syntax#comments)
 - [MariaDB](https://mariadb.com/kb/en/comment-syntax/)
 - [MySQL](https://dev.mysql.com/doc/refman/8.0/en/comments.html)
 - SingleStoreDB?
@@ -55,6 +56,7 @@ Some dialects additionally support c-style slash-comments:
 ## Links to comment syntax in all dialects
 
 - [BigQuery](https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#comments)
+- [ClickHouse](https://clickhouse.com/docs/sql-reference/syntax#comments)
 - [DB2](https://www.ibm.com/docs/en/db2/11.5?topic=statements-sql-comments)
 - [DB2i][]
 - [Hive](https://issues.apache.org/jira/browse/HIVE-15765)
