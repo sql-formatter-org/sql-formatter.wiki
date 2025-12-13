@@ -6,6 +6,8 @@ The real world implementations have lots of variation:
   - `R".."`, `r'''..'''` denotes raw strings (backslashes not used for escaping)
   - `B".."`, `b'''..'''` denotes binary strings (backslashes not used for escaping)
   - `RB".."`, `br'''..'''` the same as above, raw and binary (backslashes not used for escaping)
+- [ClickHouse][]:
+  - `'..'` (two single quotes `''` or backslash `\` used for escaping)
 - [DB2][]:
   - `'..'` (two single quotes `''` are used for escaping)
   - `X'..'` a hex string (no escaping)
@@ -82,6 +84,7 @@ The real world implementations have lots of variation:
 6. Only single-quoted versions are supported.
 
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#string_and_bytes_literals
+[clickhouse]: https://clickhouse.com/docs/sql-reference/syntax#string
 [db2]: https://www.ibm.com/docs/en/db2/11.5?topic=elements-constants#r0000731__title__6
 [db2-unicode]: https://www.ibm.com/docs/en/db2/11.5?topic=database-language-aware-collation
 [db2i]: https://www.ibm.com/docs/en/i/7.5?topic=elements-constants
