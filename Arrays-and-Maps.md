@@ -21,6 +21,7 @@ Array literals `ARRAY[1, 2, 3]`. Supported by:
 
 Map literals in JSON style `{"foo": 1, "bar": "John"}`. Supported by:
 
+- [ClickHouse][clickhouse-maps]
 - [N1QL][n1ql-literals].
 - [DuckDB][duckdb-struct]: keys can be `key`, `"key"`, `'key'`.
 
@@ -57,6 +58,7 @@ Notes:
 
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/operators#array_subscript_operator
 [clickhouse]: https://clickhouse.com/docs/sql-reference/syntax#compound
+[clickhouse-maps]: https://clickhouse.com/docs/sql-reference/data-types/map
 [clickhouse-access]: https://clickhouse.com/docs/sql-reference/operators#access-operators
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF#LanguageManualUDF-OperatorsonComplexTypes
 [spark]: https://stackoverflow.com/questions/34916038/sparksql-sql-syntax-for-nth-item-in-array
