@@ -5,6 +5,7 @@ Some SQL dialects have special syntax for creating and manipulating Array and Ma
 Array literals `[1, "two", 3]`. Supported by:
 
 - [BigQuery][bigquery-literals].
+- [ClickHouse][]
 - [DuckDB](https://duckdb.org/docs/stable/sql/data_types/list)
 - [N1QL][n1ql-literals]
 
@@ -29,6 +30,7 @@ Array and Map access using square brackets like `arr[1]` and `map['key']`.
 
 Supported by:
 
+- [ClickHouse][clickhouse-access]
 - [DB2][]
 - [DB2i][]
 - [DuckDB][duckdb-struct]<sup>1</sup>
@@ -54,6 +56,8 @@ Notes:
 2. Snowflake also supports a dot syntax to access the values of keys. The first key has to be extracted with `:` after that, `.` can be used to access deeper nested values. 
 
 [bigquery]: https://cloud.google.com/bigquery/docs/reference/standard-sql/operators#array_subscript_operator
+[clickhouse]: https://clickhouse.com/docs/sql-reference/syntax#compound
+[clickhouse-access]: https://clickhouse.com/docs/sql-reference/operators#access-operators
 [hive]: https://cwiki.apache.org/confluence/display/Hive/LanguageManual+UDF#LanguageManualUDF-OperatorsonComplexTypes
 [spark]: https://stackoverflow.com/questions/34916038/sparksql-sql-syntax-for-nth-item-in-array
 [duckdb-struct]: https://duckdb.org/docs/stable/sql/data_types/struct
