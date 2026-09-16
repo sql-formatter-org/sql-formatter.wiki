@@ -134,6 +134,7 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 #### SingleStoreDB:
 
 - [Assignment][ssdb-var]:<sup>2</sup> `:=`
+- [Arithmetic][ssdb-mod]: `%`
 - [Bitwise][ssdb-bit]: `&`, `|`, `^`, `~`, `>>`, `<<`
 - [Comparison][ssdb-comp]: `<=>` (NULL-safe equal operator)
 - [JSON][ssdb-json]: `::`, `::$`, `::%`
@@ -249,6 +250,7 @@ Notes:
 [ssdb-bit]: https://docs.singlestore.com/managed-service/en/reference/sql-reference/numeric-functions/bitwise-and----.html
 [ssdb-json]: https://docs.singlestore.com/managed-service/en/create-a-database/physical-database-schema-design/procedures-for-physical-database-schema-design/using-json.html#accessing-fields-in-a-json-object
 [ssdb-var]: https://docs.singlestore.com/managed-service/en/reference/sql-reference/user-defined-variables/set.html
+[ssdb-mod]: https://docs.singlestore.com/cloud/reference/sql-reference/aggregate-functions/mod/
 [spark-lambda]: https://github.com/sql-formatter-org/sql-formatter/issues/176
 [sqlite]: https://www.sqlite.org/lang_expr.html#operators_and_parse_affecting_attributes
 [tidb-oper]: https://docs.pingcap.com/tidb/stable/operators
