@@ -180,6 +180,7 @@ Same as Hive. Additionally (perhaps also in Hive?):
 - [Comparison][tsql-comp]: `!<`, `!>`
 - [Compound][tsql-compound]: `+=`, `-=`, `*=`, `/=`, `%=`, `&=`, `|=`, `^=`
 - [Scope resolution][tsql-scope]: `::`
+- [String concatenation][tsql-concat]: `||`
 
 #### [Trino][]:
 
@@ -260,6 +261,7 @@ Notes:
 [tsql-bit]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/bitwise-operators-transact-sql?view=sql-server-ver16
 [tsql-compound]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/compound-operators-transact-sql?view=sql-server-ver16
 [tsql-comp]: https://docs.microsoft.com/en-us/sql/t-sql/language-elements/comparison-operators-transact-sql?view=sql-server-ver16
+[tsql-concat]: https://learn.microsoft.com/en-us/sql/t-sql/language-elements/string-concatenation-pipes-transact-sql?view=sql-server-ver17
 [trino]: https://trino.io/docs/current/functions/list.html#id1
 [trino-arg]: https://trino.io/docs/current/functions/table.html#argument-passing-conventions
 [trino-comp]: https://trino.io/docs/current/functions/comparison.html#is-distinct-operator
