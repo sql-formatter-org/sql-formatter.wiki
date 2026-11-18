@@ -155,6 +155,8 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 Same as Hive. Additionally (perhaps also in Hive?):
 
 - [Lambda expression][spark-lambda]: `->`
+- [Bitwise][spark-op]: `<<`, `>>`, `>>>`
+- [Named function params][spark-func]: `=>`
 
 #### [SQLite][]:
 
@@ -253,6 +255,8 @@ Notes:
 [ssdb-var]: https://docs.singlestore.com/managed-service/en/reference/sql-reference/user-defined-variables/set.html
 [ssdb-mod]: https://docs.singlestore.com/cloud/reference/sql-reference/aggregate-functions/mod/
 [spark-lambda]: https://github.com/sql-formatter-org/sql-formatter/issues/176
+[spark-op]: https://spark.apache.org/docs/latest/sql-ref-operators.html
+[spark-func]: https://spark.apache.org/docs/latest/sql-ref-function-invocation.html
 [sqlite]: https://www.sqlite.org/lang_expr.html#operators_and_parse_affecting_attributes
 [tidb-oper]: https://docs.pingcap.com/tidb/stable/operators
 [tidb-num]: https://docs.pingcap.com/tidb/stable/numeric-functions-and-operators
