@@ -128,6 +128,8 @@ Below only additional non-standard operators are listed (the uncommon ones (`::`
 
 - Arithmetic: `^`, `%`, `@` (absolute value), `|/` (square root) `||/` cube root
 - Bitwise: `&`, `|`, `#`, `~`, `<<`, `>>`
+- [Pattern matching](https://docs.aws.amazon.com/redshift/latest/dg/r_patternmatching_condition_like.html): `~~`, `~~*`, `!~~`, `!~~*`
+- [Posix Regex](https://docs.aws.amazon.com/redshift/latest/dg/pattern-matching-conditions-posix.html): `~`, `!~`
 - String concatenation: `||`
 - [Type cast](https://docs.aws.amazon.com/redshift/latest/dg/r_CAST_function.html): `::`
 
