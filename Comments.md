@@ -37,6 +37,7 @@ Some dialects additionally support shell-style hash-comments:
 
 - [BigQuery](https://cloud.google.com/bigquery/docs/reference/standard-sql/lexical#comments)
 - [ClickHouse](https://clickhouse.com/docs/sql-reference/syntax#comments)
+- [DuckDB](https://github.com/duckdb/duckdb/blob/8d78114e90a53823803660bf821f6073ac87da8c/tools/shell/shell.cpp#L3253-L3269) (only at start of a line)
 - [MariaDB](https://mariadb.com/kb/en/comment-syntax/)
 - [MySQL](https://dev.mysql.com/doc/refman/8.0/en/comments.html)
 - SingleStoreDB?
